@@ -1,0 +1,1001 @@
+appliance_name,appliance_type,brand_tier,usage_level,city_tier,star_rating,age_years,usage_hours_per_day,voltage_fluctuation_index,power_outage_days_per_month,water_hardness_ppm,ambient_temp_c,humidity_level,maintenance_quality,past_breakdowns,under_warranty,last_service_days_ago,days_to_next_service
+Kitchen Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,4,1.6,13.5,0.3,0.5,281,31,0.82,0.79,0,1,168,240
+Kitchen Water Purifier,Water Purifier,Budget,Medium,Tier 2,3,8.8,6.0,0.45,3.6,266,37,0.86,0.53,2,0,69,-24
+Main Ceiling Fan,Ceiling Fan,Premium,Low,Tier 1,4,2.6,8.2,0.25,1.4,294,21,0.72,0.61,0,0,364,50
+Utility Microwave,Microwave,Mid,High,Tier 1,4,0.3,1.5,0.2,1.6,59,30,0.8,0.49,0,1,144,240
+Office AC,AC,Budget,Low,Tier 2,3,2.9,4.2,0.36,3.8,205,29,0.44,0.4,0,0,161,-23
+Living Room Inverter,Inverter,Premium,High,Tier 1,4,4.4,7.7,0.31,2.2,50,41,0.45,0.9,0,0,160,44
+Office Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,3,4.7,10.3,0.39,1.5,312,35,0.58,0.7,2,0,172,106
+Living Room Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,2,1.5,8.0,0.23,0.0,356,25,0.62,0.57,1,0,229,172
+Utility AC,AC,Budget,Low,Tier 2,3,3.8,4.5,0.24,3.4,546,29,0.6,0.46,0,0,106,38
+Main Water Purifier,Water Purifier,Mid,High,Tier 2,4,6.3,6.8,0.45,1.8,346,41,0.42,0.74,1,0,31,51
+Bedroom Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,1.0,1.8,0.39,1.6,250,36,0.76,0.38,1,0,120,97
+Main RO Pump,RO Pump,Budget,High,Tier 2,4,1.5,3.1,0.7,1.4,296,26,0.88,0.51,1,0,101,10
+Main Microwave,Microwave,Budget,High,Tier 2,1,4.8,0.7,0.25,3.7,372,30,0.77,0.56,0,0,118,84
+Main Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,4,4.9,10.1,0.56,8.6,232,31,0.75,0.35,2,0,330,-60
+Main Water Purifier,Water Purifier,Budget,Medium,Tier 1,3,8.1,6.0,0.24,1.7,168,29,0.65,0.47,1,0,66,-8
+Utility Refrigerator,Refrigerator,Mid,High,Tier 1,4,3.9,24.0,0.43,0.6,349,22,0.52,0.51,0,0,239,-34
+Hall Geyser,Geyser,Budget,High,Tier 2,3,4.1,2.0,0.34,3.6,205,28,0.63,0.67,0,0,76,69
+Kitchen AC,AC,Budget,Low,Tier 3,2,1.9,3.7,0.7,1.7,330,40,0.87,0.68,1,1,122,-6
+Bedroom Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,4,8.2,10.4,0.16,0.0,221,30,0.58,0.61,0,0,167,36
+Utility Microwave,Microwave,Budget,Low,Tier 2,3,8.6,1.2,0.54,2.1,351,31,0.57,0.47,2,0,229,-60
+Guest Air Purifier,Air Purifier,Mid,Medium,Tier 3,4,3.6,7.0,0.57,1.1,345,33,0.75,0.43,0,0,127,12
+Living Room Washing Machine,Washing Machine,Budget,High,Tier 2,2,2.1,2.5,0.29,1.8,328,45,0.76,0.5,0,0,121,63
+Main Inverter,Inverter,Budget,Medium,Tier 3,1,3.6,6.3,0.48,4.7,493,32,0.52,0.38,1,0,203,-60
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,2,3.8,9.9,0.54,5.9,536,39,0.59,0.49,1,0,138,148
+Living Room Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,2.0,10.3,0.45,4.2,306,28,0.56,0.6,2,0,281,119
+Bedroom Refrigerator,Refrigerator,Budget,Low,Tier 1,2,2.3,17.0,0.2,0.0,216,30,0.63,0.5,0,0,167,131
+Kitchen Water Purifier,Water Purifier,Mid,Medium,Tier 3,4,8.6,5.0,0.54,1.3,600,32,0.75,0.48,2,0,45,1
+Living Room AC,AC,Budget,High,Tier 1,3,5.3,7.9,0.3,0.4,171,27,0.52,0.53,1,0,83,2
+Hall AC,AC,Mid,Medium,Tier 2,4,3.1,6.3,0.16,5.1,174,31,0.75,0.51,0,0,110,16
+Office Microwave,Microwave,Mid,Medium,Tier 2,3,1.6,0.4,0.37,0.0,348,37,0.63,0.5,0,1,237,183
+Main Air Purifier,Air Purifier,Budget,High,Tier 2,2,2.3,7.7,0.58,1.4,438,27,0.9,0.59,0,0,82,28
+Hall Inverter,Inverter,Mid,Low,Tier 2,3,0.9,5.2,0.61,1.4,360,32,0.66,0.34,0,1,244,0
+Hall Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,4.4,3.4,0.37,3.0,309,36,0.61,0.69,1,0,205,-46
+Hall Washing Machine,Washing Machine,Budget,Low,Tier 3,1,2.2,0.5,0.71,6.0,246,27,0.69,0.47,0,0,111,65
+Bedroom Water Purifier,Water Purifier,Budget,High,Tier 2,2,4.7,5.7,0.44,3.3,314,39,0.58,0.57,4,0,85,-42
+Guest Refrigerator,Refrigerator,Mid,High,Tier 2,3,6.2,24.0,0.56,2.8,456,32,0.4,0.64,2,0,229,-60
+Utility AC,AC,Premium,Medium,Tier 1,5,4.7,5.9,0.28,0.0,109,31,0.59,0.67,1,0,91,42
+Living Room Water Purifier,Water Purifier,Budget,Low,Tier 2,1,2.8,4.0,0.54,2.6,293,20,0.59,0.39,0,0,46,49
+Hall Refrigerator,Refrigerator,Mid,Low,Tier 2,3,1.9,17.2,0.39,4.4,277,30,0.43,0.43,0,0,136,153
+Hall Microwave,Microwave,Mid,Medium,Tier 1,2,1.4,0.7,0.13,2.3,157,34,0.61,0.57,0,0,200,185
+Hall Water Purifier,Water Purifier,Budget,Medium,Tier 1,2,8.1,5.3,0.3,1.3,242,42,0.37,0.63,1,0,125,-60
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 2,4,4.6,12.6,0.39,0.0,369,35,0.58,0.48,0,0,176,114
+Bedroom Air Purifier,Air Purifier,Mid,High,Tier 2,3,3.0,7.7,0.43,3.0,368,39,0.65,0.62,0,0,54,72
+Guest Washing Machine,Washing Machine,Premium,Medium,Tier 2,3,5.6,1.8,0.55,2.2,213,25,0.63,0.42,0,0,111,27
+Main Ceiling Fan,Ceiling Fan,Premium,High,Tier 1,5,7.2,12.0,0.05,0.0,72,31,0.57,0.7,0,0,103,145
+Guest Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,2,2.2,12.3,0.55,0.1,244,39,0.61,0.69,0,0,223,144
+Kitchen Washing Machine,Washing Machine,Budget,Medium,Tier 1,3,4.5,1.1,0.47,0.3,174,27,0.53,0.53,1,0,137,47
+Bedroom Refrigerator,Refrigerator,Mid,Medium,Tier 3,4,4.5,24.0,0.57,5.8,600,38,0.62,0.4,2,0,318,-60
+Utility Microwave,Microwave,Budget,High,Tier 3,3,9.2,0.9,0.45,7.7,600,36,0.63,0.37,1,0,210,-60
+Main AC,AC,Budget,Low,Tier 1,3,2.9,4.6,0.31,1.4,399,34,0.51,0.2,0,0,161,-20
+Hall Refrigerator,Refrigerator,Premium,High,Tier 2,4,1.9,24.0,0.41,3.5,217,30,0.65,0.58,0,1,133,170
+Utility AC,AC,Budget,Low,Tier 1,3,4.8,3.3,0.49,0.9,271,26,0.65,0.68,0,0,84,25
+Office Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,3,5.9,10.4,0.51,0.5,298,43,0.6,0.53,2,0,170,51
+Kitchen Microwave,Microwave,Mid,High,Tier 1,4,4.2,0.2,0.39,1.4,288,36,0.91,0.54,0,0,100,186
+Utility Air Purifier,Air Purifier,Budget,Medium,Tier 1,2,9.6,6.7,0.17,1.2,188,34,0.6,0.27,2,0,115,-35
+Guest Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,2,2.9,8.9,0.45,1.2,461,30,0.59,0.35,1,0,206,97
+Guest Water Purifier,Water Purifier,Premium,Medium,Tier 3,5,4.3,5.5,0.66,4.8,420,32,0.57,0.79,0,0,100,19
+Utility Geyser,Geyser,Mid,Low,Tier 1,5,1.1,0.5,0.29,0.9,232,33,0.5,0.67,0,0,167,71
+Bedroom AC,AC,Budget,Low,Tier 2,2,1.8,4.8,0.44,1.9,151,34,0.7,0.34,0,1,116,23
+Kitchen AC,AC,Budget,Medium,Tier 2,4,2.2,7.9,0.47,1.5,391,36,0.54,0.42,1,0,65,63
+Living Room Microwave,Microwave,Premium,Medium,Tier 3,4,3.3,0.2,1.0,1.7,389,27,0.55,0.65,1,0,256,115
+Office Water Purifier,Water Purifier,Budget,Medium,Tier 2,2,1.3,5.4,0.36,1.7,371,23,0.56,0.36,0,1,72,64
+Office Geyser,Geyser,Mid,Low,Tier 1,5,5.6,0.2,0.54,0.0,241,33,0.5,0.36,1,0,205,-46
+Office Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,2,2.1,13.3,0.51,2.9,340,22,0.41,0.48,0,0,136,195
+Bedroom Microwave,Microwave,Budget,Medium,Tier 1,2,12.0,0.5,0.34,2.0,216,30,0.56,0.62,3,0,279,-60
+Hall Geyser,Geyser,Premium,Medium,Tier 3,5,2.1,1.6,0.82,3.6,514,29,0.72,0.72,0,0,194,23
+Office Geyser,Geyser,Mid,Medium,Tier 1,3,4.0,1.0,0.32,0.0,202,35,0.64,0.71,1,0,139,43
+Office Washing Machine,Washing Machine,Premium,Low,Tier 2,4,3.6,1.7,0.46,1.3,160,44,0.81,0.51,0,0,219,-5
+Hall AC,AC,Budget,High,Tier 1,2,1.7,6.9,0.28,0.0,271,20,0.71,0.56,1,1,91,51
+Office Water Purifier,Water Purifier,Mid,Medium,Tier 2,4,3.3,5.7,0.51,0.0,231,45,0.68,0.52,0,0,122,-4
+Utility Refrigerator,Refrigerator,Premium,Low,Tier 3,3,3.3,16.6,0.63,2.0,261,31,0.85,0.64,0,0,268,-48
+Bedroom Washing Machine,Washing Machine,Budget,High,Tier 2,2,6.7,1.5,0.32,4.2,208,34,0.61,0.47,0,0,129,-26
+Hall Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,3,4.9,14.0,0.54,4.2,351,24,0.63,0.42,0,0,173,51
+Utility Refrigerator,Refrigerator,Premium,High,Tier 3,4,5.5,24.0,0.88,3.0,408,38,0.62,0.29,0,0,109,22
+Hall AC,AC,Budget,High,Tier 3,2,6.6,8.9,0.87,1.6,164,32,0.81,0.59,0,0,48,18
+Utility Refrigerator,Refrigerator,Mid,High,Tier 1,4,5.6,24.0,0.39,0.6,185,32,0.62,0.64,1,0,201,-60
+Guest Refrigerator,Refrigerator,Premium,Medium,Tier 2,5,4.4,23.5,0.31,3.4,449,20,0.54,0.52,0,0,131,117
+Main Microwave,Microwave,Budget,Medium,Tier 2,1,2.2,0.5,0.59,3.9,270,32,0.69,0.56,0,0,288,31
+Hall Geyser,Geyser,Budget,Medium,Tier 2,3,4.3,1.6,0.48,2.7,302,37,0.52,0.45,1,0,145,-3
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,3,1.9,10.9,0.36,1.2,314,31,0.68,0.5,0,0,301,80
+Main Microwave,Microwave,Budget,Low,Tier 1,2,3.5,0.7,0.36,1.2,292,39,0.67,0.46,0,0,245,95
+Guest Washing Machine,Washing Machine,Budget,Low,Tier 3,3,3.2,1.4,0.75,1.2,543,39,0.6,0.51,0,0,133,51
+Living Room Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,4,3.3,9.9,0.58,1.7,87,28,0.69,0.4,0,0,261,78
+Utility Refrigerator,Refrigerator,Budget,High,Tier 3,2,1.3,24.0,0.65,7.8,600,42,0.44,0.32,0,1,131,66
+Hall AC,AC,Mid,High,Tier 3,4,0.2,8.6,0.51,4.8,496,32,0.64,0.64,0,1,47,141
+Bedroom AC,AC,Budget,Medium,Tier 2,3,2.8,6.0,0.56,0.0,591,32,0.56,0.48,2,0,164,-45
+Kitchen Air Purifier,Air Purifier,Budget,Low,Tier 3,4,7.7,4.0,0.51,5.2,326,33,0.95,0.43,2,0,84,-18
+Bedroom Water Purifier,Water Purifier,Budget,Medium,Tier 3,2,4.0,4.7,0.15,2.5,208,32,0.64,0.53,2,0,53,40
+Kitchen Refrigerator,Refrigerator,Mid,Medium,Tier 2,4,7.3,23.7,0.62,4.0,321,16,0.55,0.47,1,0,177,-60
+Utility Water Purifier,Water Purifier,Mid,High,Tier 2,4,1.9,5.7,0.51,3.8,290,31,0.45,0.49,0,1,80,69
+Office AC,AC,Budget,High,Tier 1,3,2.7,7.3,0.33,1.4,279,24,0.78,0.59,0,0,25,121
+Office Microwave,Microwave,Premium,High,Tier 2,5,12.0,1.7,0.4,2.7,438,42,0.58,0.52,2,0,239,-60
+Hall Water Purifier,Water Purifier,Mid,High,Tier 1,3,2.0,6.4,0.22,2.0,212,42,0.53,0.63,0,0,41,70
+Kitchen Washing Machine,Washing Machine,Budget,High,Tier 1,1,5.5,2.8,0.48,2.1,198,37,0.66,0.46,5,0,114,-3
+Utility Washing Machine,Washing Machine,Premium,Medium,Tier 2,5,5.4,0.3,0.39,1.1,377,31,0.7,0.8,0,0,111,59
+Hall Microwave,Microwave,Budget,Low,Tier 2,2,5.1,0.8,0.64,3.3,292,26,0.7,0.57,1,0,420,-60
+Kitchen Washing Machine,Washing Machine,Budget,Low,Tier 1,2,5.5,1.2,0.34,0.5,189,28,0.62,0.6,0,0,183,-31
+Guest AC,AC,Mid,Medium,Tier 3,4,2.0,5.7,0.68,2.3,544,44,0.64,0.31,0,0,80,48
+Office AC,AC,Budget,Medium,Tier 3,3,2.9,6.1,0.71,7.3,571,28,0.65,0.44,0,0,93,1
+Kitchen Inverter,Inverter,Budget,Low,Tier 1,2,0.3,3.9,0.5,1.6,318,18,0.66,0.41,0,1,197,67
+Utility RO Pump,RO Pump,Mid,High,Tier 1,4,9.4,2.0,0.13,1.2,205,38,0.67,0.6,2,0,76,-30
+Office Microwave,Microwave,Budget,Low,Tier 1,1,5.5,1.0,0.56,0.3,50,41,0.75,0.27,0,0,332,-60
+Living Room Refrigerator,Refrigerator,Mid,High,Tier 3,4,2.2,24.0,0.59,7.3,402,42,0.63,0.32,1,0,144,16
+Office Inverter,Inverter,Premium,High,Tier 3,3,1.9,7.6,0.71,9.5,329,38,0.52,0.79,0,1,66,163
+Main Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,4,7.7,9.4,0.21,0.2,208,39,0.6,0.64,1,0,209,-10
+Bedroom Air Purifier,Air Purifier,Mid,Medium,Tier 3,4,2.1,5.1,0.82,2.1,339,32,0.71,0.46,0,0,107,51
+Guest Water Purifier,Water Purifier,Mid,Medium,Tier 1,4,2.2,5.1,0.28,0.9,218,20,0.41,0.49,0,0,61,60
+Bedroom Refrigerator,Refrigerator,Premium,Medium,Tier 1,5,1.6,24.0,0.42,1.5,126,32,0.41,0.62,0,0,232,98
+Living Room AC,AC,Budget,Low,Tier 3,2,6.2,4.3,0.68,3.7,266,36,0.73,0.47,1,0,129,-60
+Main RO Pump,RO Pump,Budget,High,Tier 1,1,7.2,2.4,0.45,4.2,330,31,0.8,0.51,3,0,67,5
+Bedroom Water Purifier,Water Purifier,Mid,Medium,Tier 1,3,3.2,5.1,0.38,1.1,133,31,0.47,0.79,0,0,105,26
+Hall Refrigerator,Refrigerator,Mid,Medium,Tier 2,5,7.3,24.0,0.26,1.5,320,26,0.63,0.53,0,0,88,89
+Living Room Washing Machine,Washing Machine,Budget,High,Tier 2,3,4.8,2.9,0.42,1.7,425,26,0.57,0.51,0,0,83,53
+Office Geyser,Geyser,Mid,Medium,Tier 3,3,1.5,1.9,0.6,8.1,530,43,0.59,0.33,0,1,177,5
+Living Room Refrigerator,Refrigerator,Budget,Medium,Tier 3,2,8.9,22.2,0.82,4.2,515,43,0.66,0.41,0,0,302,-60
+Office Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 1,4,1.6,10.3,0.16,2.1,247,32,0.46,0.77,0,1,400,24
+Utility Air Purifier,Air Purifier,Budget,Low,Tier 1,3,3.3,3.6,0.29,0.0,285,34,0.49,0.51,1,0,114,38
+Guest Air Purifier,Air Purifier,Budget,Medium,Tier 3,2,3.2,5.1,0.73,6.6,585,26,0.58,0.39,2,0,102,-17
+Main Water Purifier,Water Purifier,Budget,Medium,Tier 1,1,2.8,4.9,0.05,0.3,258,36,0.6,0.59,0,0,96,14
+Bedroom Microwave,Microwave,Budget,Medium,Tier 3,2,0.6,0.8,0.58,6.0,200,43,0.48,0.63,0,1,327,100
+Kitchen Geyser,Geyser,Budget,Low,Tier 2,2,12.0,0.2,0.37,1.3,262,23,0.71,0.52,1,0,176,-60
+Office Microwave,Microwave,Budget,Medium,Tier 1,2,0.7,1.0,0.39,0.6,283,35,0.57,0.69,0,1,301,126
+Main AC,AC,Budget,Medium,Tier 3,1,9.3,6.5,0.7,2.3,345,35,0.57,0.52,0,0,117,-44
+Bedroom Washing Machine,Washing Machine,Budget,Medium,Tier 1,3,1.9,1.8,0.14,1.6,366,35,0.65,0.68,0,0,164,66
+Utility AC,AC,Budget,Low,Tier 2,2,2.4,3.7,0.49,3.9,313,42,0.6,0.43,0,0,91,12
+Guest Water Purifier,Water Purifier,Budget,Low,Tier 2,2,8.7,2.9,0.37,1.3,329,44,0.72,0.48,3,0,86,-36
+Kitchen Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,5.1,2.4,0.65,0.2,444,31,0.51,0.48,0,0,118,-5
+Living Room AC,AC,Budget,Low,Tier 2,2,1.2,3.3,0.64,4.5,300,36,0.45,0.57,1,0,80,72
+Main AC,AC,Budget,Medium,Tier 2,3,1.1,6.6,0.58,1.5,339,33,0.58,0.6,0,0,50,111
+Office Geyser,Geyser,Budget,High,Tier 3,4,4.6,1.9,0.45,4.1,528,28,0.63,0.47,1,0,83,13
+Guest Refrigerator,Refrigerator,Budget,Medium,Tier 3,1,1.6,23.9,0.37,2.6,243,34,0.47,0.56,0,0,176,85
+Main RO Pump,RO Pump,Mid,High,Tier 2,5,5.3,2.2,0.55,3.5,289,36,0.45,0.48,0,0,74,22
+Guest Geyser,Geyser,Premium,Low,Tier 1,5,5.6,1.0,0.17,1.5,295,33,0.64,0.86,0,0,188,6
+Hall Washing Machine,Washing Machine,Premium,Low,Tier 2,5,2.0,1.6,0.52,4.8,327,27,0.53,0.82,0,0,186,80
+Main Geyser,Geyser,Mid,High,Tier 3,3,2.5,1.1,0.7,6.6,596,29,0.45,0.58,1,0,88,19
+Guest AC,AC,Mid,High,Tier 1,3,4.7,8.1,0.36,1.8,78,29,0.74,0.62,3,0,55,27
+Kitchen Inverter,Inverter,Budget,High,Tier 2,1,2.0,7.9,0.26,2.3,134,27,0.54,0.59,1,1,147,53
+Utility Water Purifier,Water Purifier,Mid,Low,Tier 2,5,4.0,3.1,0.44,2.1,405,34,0.76,0.44,1,0,93,10
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,4,12.0,13.5,0.35,1.5,298,35,0.62,0.62,1,0,151,23
+Guest AC,AC,Mid,Medium,Tier 2,3,4.9,4.7,0.51,2.2,299,38,0.66,0.59,1,0,96,-7
+Utility Water Purifier,Water Purifier,Premium,Medium,Tier 1,4,2.8,5.2,0.21,1.9,256,27,0.59,0.59,0,0,59,82
+Kitchen Water Purifier,Water Purifier,Budget,Low,Tier 3,1,12.0,4.5,0.66,2.5,509,29,0.3,0.51,2,0,80,-14
+Living Room RO Pump,RO Pump,Mid,High,Tier 3,3,6.5,4.1,0.57,1.0,322,41,0.48,0.35,4,0,59,26
+Bedroom Geyser,Geyser,Mid,Low,Tier 3,4,1.6,1.3,0.61,4.1,335,31,0.6,0.45,0,0,146,87
+Bedroom Water Purifier,Water Purifier,Budget,High,Tier 2,2,1.9,6.3,0.36,4.9,341,32,0.66,0.5,0,1,69,53
+Living Room Refrigerator,Refrigerator,Premium,Medium,Tier 1,5,0.8,23.6,0.16,1.6,301,31,0.41,0.66,0,1,216,159
+Main Washing Machine,Washing Machine,Budget,High,Tier 2,3,4.7,2.2,0.78,4.1,192,39,0.61,0.51,0,0,157,-14
+Kitchen Geyser,Geyser,Premium,High,Tier 3,5,0.5,2.3,0.59,2.2,396,39,0.49,0.66,0,1,132,143
+Living Room Water Purifier,Water Purifier,Mid,High,Tier 2,4,12.0,6.0,0.25,1.9,293,39,0.65,0.45,2,0,93,-38
+Bedroom AC,AC,Budget,Low,Tier 3,1,3.1,4.7,0.48,3.1,470,32,0.62,0.52,0,0,150,-22
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Low,Tier 1,4,6.7,8.3,0.26,0.9,219,27,0.71,0.51,1,0,342,-60
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,3,2.9,10.0,0.69,2.0,354,44,0.75,0.72,0,0,198,177
+Utility AC,AC,Mid,Medium,Tier 1,3,4.6,5.2,0.22,0.9,332,37,0.68,0.59,1,0,129,-55
+Guest Geyser,Geyser,Mid,Low,Tier 1,3,3.4,0.2,0.28,2.5,171,29,0.72,0.46,0,0,127,53
+Guest AC,AC,Mid,Low,Tier 2,3,3.9,4.7,0.48,0.1,288,41,0.58,0.43,0,0,69,34
+Guest Microwave,Microwave,Premium,Medium,Tier 1,4,8.1,0.6,0.35,1.4,77,29,0.95,0.89,0,0,345,-60
+Hall Refrigerator,Refrigerator,Budget,Low,Tier 1,2,10.7,17.3,0.28,0.0,156,40,0.47,0.5,1,0,146,0
+Kitchen Microwave,Microwave,Budget,Low,Tier 1,1,10.2,0.2,0.51,0.1,266,41,0.56,0.39,0,0,332,-60
+Living Room Air Purifier,Air Purifier,Budget,High,Tier 2,3,12.0,8.3,0.55,2.8,355,26,0.73,0.6,1,0,49,21
+Main Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,1,2.1,9.9,0.71,7.9,492,35,0.71,0.4,0,0,316,-7
+Living Room AC,AC,Budget,High,Tier 1,1,4.9,7.4,0.37,0.6,270,37,0.68,0.63,1,0,107,-12
+Bedroom RO Pump,RO Pump,Budget,High,Tier 2,2,2.2,3.0,0.62,1.6,550,45,0.7,0.61,1,0,84,0
+Hall Refrigerator,Refrigerator,Budget,Low,Tier 3,1,7.9,16.1,0.63,1.9,330,28,0.37,0.48,2,0,333,-60
+Main AC,AC,Budget,High,Tier 1,4,1.7,9.0,0.18,1.0,74,41,0.81,0.84,1,0,77,58
+Guest Geyser,Geyser,Premium,Medium,Tier 1,4,8.2,1.4,0.34,0.0,125,32,0.6,0.54,2,0,217,-60
+Main Washing Machine,Washing Machine,Budget,Medium,Tier 3,2,4.3,2.2,0.69,2.9,336,25,0.77,0.35,1,0,174,-48
+Main Ceiling Fan,Ceiling Fan,Premium,Low,Tier 3,4,3.5,6.7,0.83,3.8,303,31,0.38,0.62,0,0,210,176
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Low,Tier 2,2,3.8,6.4,0.28,2.6,330,32,0.65,0.77,1,0,298,18
+Bedroom Washing Machine,Washing Machine,Budget,Low,Tier 3,2,1.4,1.1,0.44,7.0,570,26,0.55,0.67,1,1,168,34
+Kitchen Inverter,Inverter,Mid,Medium,Tier 1,4,1.5,6.7,0.3,0.9,359,34,0.69,0.75,0,1,142,152
+Hall Refrigerator,Refrigerator,Budget,High,Tier 1,2,4.4,24.0,0.37,0.2,265,38,0.66,0.45,2,0,69,70
+Utility Water Purifier,Water Purifier,Budget,Medium,Tier 2,2,4.4,4.5,0.26,3.1,556,33,0.66,0.42,0,0,86,-44
+Living Room Refrigerator,Refrigerator,Mid,High,Tier 1,4,2.3,24.0,0.17,0.1,188,29,0.49,0.5,1,0,82,212
+Main RO Pump,RO Pump,Budget,High,Tier 3,3,3.0,3.5,0.75,5.6,224,31,0.61,0.36,1,0,15,48
+Office Refrigerator,Refrigerator,Budget,Medium,Tier 2,2,5.2,24.0,0.26,1.6,436,32,0.6,0.68,2,0,171,10
+Main AC,AC,Mid,Low,Tier 3,3,2.0,4.4,0.44,8.1,199,33,0.68,0.47,0,1,98,52
+Bedroom Water Purifier,Water Purifier,Budget,High,Tier 2,3,0.7,6.9,0.59,1.9,237,39,0.74,0.49,0,1,42,87
+Living Room Inverter,Inverter,Mid,Medium,Tier 1,4,9.6,6.4,0.37,0.0,267,34,0.64,0.69,5,0,10,108
+Bedroom Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,2,4.6,6.3,0.22,1.1,211,24,0.47,0.35,0,0,214,71
+Bedroom Air Purifier,Air Purifier,Premium,Medium,Tier 1,5,2.6,5.4,0.35,0.9,203,29,0.63,0.76,0,0,85,95
+Living Room Ceiling Fan,Ceiling Fan,Mid,High,Tier 3,5,2.2,12.3,0.64,4.7,278,33,0.93,0.37,1,0,140,181
+Kitchen Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 1,4,1.9,9.2,0.28,0.8,219,39,0.82,0.71,0,1,262,159
+Guest Water Purifier,Water Purifier,Mid,Medium,Tier 1,4,7.9,5.5,0.25,1.2,310,40,0.26,0.53,1,0,110,-59
+Utility Washing Machine,Washing Machine,Budget,Low,Tier 1,2,1.2,1.4,0.35,1.2,222,43,0.63,0.47,0,1,204,57
+Guest Ceiling Fan,Ceiling Fan,Mid,Low,Tier 1,4,4.9,7.0,0.16,0.2,145,33,0.73,0.63,0,0,386,-42
+Bedroom Microwave,Microwave,Budget,Low,Tier 3,2,4.9,0.2,0.67,7.4,270,37,0.6,0.48,2,0,393,-60
+Kitchen Washing Machine,Washing Machine,Mid,High,Tier 1,5,6.2,3.6,0.32,0.7,147,23,0.56,0.57,2,0,72,76
+Kitchen AC,AC,Mid,High,Tier 3,4,2.8,7.3,0.64,2.2,467,35,0.59,0.54,0,0,87,23
+Bedroom Air Purifier,Air Purifier,Budget,Low,Tier 1,2,9.1,5.4,0.46,1.1,251,26,0.69,0.45,0,0,147,-60
+Utility Refrigerator,Refrigerator,Premium,Medium,Tier 2,3,6.4,23.1,0.35,2.2,232,32,0.48,0.78,0,0,166,17
+Guest RO Pump,RO Pump,Budget,Low,Tier 2,2,2.7,1.3,0.37,4.5,77,45,0.76,0.48,0,0,90,33
+Office Refrigerator,Refrigerator,Mid,Low,Tier 1,5,2.1,15.5,0.28,1.1,258,34,0.61,0.54,0,0,280,50
+Office AC,AC,Mid,Medium,Tier 3,4,3.4,6.2,0.7,3.0,312,27,0.51,0.4,2,0,55,34
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,1,2.7,9.3,0.63,5.0,503,34,0.75,0.42,3,0,154,88
+Office AC,AC,Mid,Medium,Tier 3,5,1.8,5.4,0.32,5.0,329,29,0.43,0.72,1,0,81,100
+Guest Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,3.9,23.2,0.29,1.1,131,26,0.55,0.59,1,0,219,24
+Utility Geyser,Geyser,Budget,Medium,Tier 1,2,3.1,2.0,0.3,1.2,234,45,0.55,0.41,0,0,137,22
+Office Ceiling Fan,Ceiling Fan,Mid,Low,Tier 2,2,10.4,7.4,0.65,0.7,579,38,0.88,0.66,1,0,386,-60
+Bedroom Refrigerator,Refrigerator,Budget,Low,Tier 1,2,2.6,17.9,0.26,1.5,287,34,0.54,0.49,0,0,171,101
+Utility Washing Machine,Washing Machine,Mid,High,Tier 2,2,2.1,1.9,0.52,3.2,335,30,0.36,0.58,0,0,73,127
+Kitchen Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,2,3.8,13.1,0.86,3.4,359,30,0.55,0.43,0,0,204,58
+Living Room Inverter,Inverter,Premium,High,Tier 2,5,4.5,7.0,0.62,2.0,127,41,0.67,0.85,0,0,86,100
+Main Water Purifier,Water Purifier,Premium,High,Tier 3,5,4.7,6.3,0.42,3.9,285,34,0.71,0.58,0,0,47,53
+Hall AC,AC,Budget,Medium,Tier 2,2,4.7,5.7,0.56,3.1,50,15,0.89,0.67,1,0,43,22
+Kitchen AC,AC,Budget,High,Tier 1,3,3.9,8.1,0.35,0.8,376,45,0.79,0.42,1,0,84,-11
+Kitchen Refrigerator,Refrigerator,Mid,Medium,Tier 1,5,3.7,24.0,0.26,0.9,357,33,0.64,0.56,1,0,284,-12
+Kitchen AC,AC,Mid,Low,Tier 2,2,5.7,4.8,0.56,3.8,363,34,0.51,0.72,0,0,87,-11
+Hall Microwave,Microwave,Budget,Low,Tier 2,2,1.7,0.2,0.3,3.6,335,39,0.81,0.52,0,1,385,20
+Utility AC,AC,Budget,Low,Tier 1,3,2.1,4.8,0.22,1.4,80,35,0.58,0.82,2,0,126,54
+Hall Water Purifier,Water Purifier,Budget,Low,Tier 2,3,1.0,3.5,0.42,4.8,296,36,0.54,0.47,0,1,43,100
+Bedroom Microwave,Microwave,Premium,Medium,Tier 3,4,1.7,0.4,0.52,4.9,600,29,0.57,0.68,0,0,168,240
+Hall Geyser,Geyser,Mid,High,Tier 3,4,7.4,1.5,0.71,2.8,436,25,0.47,0.73,1,0,67,33
+Kitchen Refrigerator,Refrigerator,Premium,High,Tier 2,5,5.5,24.0,0.44,2.1,258,34,0.56,0.52,0,0,130,46
+Hall Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,4,11.3,11.0,0.24,0.6,62,41,0.59,0.4,3,0,264,-60
+Utility Air Purifier,Air Purifier,Premium,Low,Tier 1,5,9.7,4.4,0.43,0.5,344,28,0.71,0.65,0,0,177,-60
+Guest Air Purifier,Air Purifier,Budget,High,Tier 2,1,5.5,7.9,0.53,3.0,312,28,0.57,0.6,1,0,37,41
+Utility AC,AC,Budget,Medium,Tier 1,1,4.2,5.8,0.13,1.4,62,39,0.47,0.36,1,0,87,1
+Bedroom AC,AC,Premium,Low,Tier 2,3,3.8,5.7,0.24,3.4,218,29,0.43,0.77,0,0,92,53
+Guest RO Pump,RO Pump,Premium,Medium,Tier 2,5,0.5,3.3,0.37,2.5,179,30,0.65,0.76,0,1,58,127
+Living Room Washing Machine,Washing Machine,Budget,Medium,Tier 1,3,3.5,1.4,0.14,1.1,208,30,0.63,0.79,1,0,145,75
+Guest Washing Machine,Washing Machine,Budget,Medium,Tier 1,3,2.4,1.6,0.41,0.4,239,32,0.55,0.68,0,0,141,96
+Kitchen Water Purifier,Water Purifier,Mid,High,Tier 1,3,1.8,6.4,0.23,1.4,175,23,0.56,0.64,0,0,25,90
+Utility Microwave,Microwave,Budget,High,Tier 3,2,5.0,0.9,0.69,0.0,513,29,0.67,0.61,1,0,176,69
+Office Inverter,Inverter,Budget,Medium,Tier 2,1,3.2,5.6,0.75,3.3,329,33,0.79,0.56,1,0,96,25
+Hall Refrigerator,Refrigerator,Premium,Low,Tier 1,4,4.0,17.1,0.38,0.9,316,33,0.53,0.69,0,0,241,42
+Kitchen RO Pump,RO Pump,Budget,High,Tier 3,2,1.6,4.1,0.27,5.8,377,39,0.63,0.31,0,0,101,-10
+Living Room AC,AC,Mid,Medium,Tier 2,4,6.5,5.2,0.37,3.3,600,43,0.73,0.48,4,0,117,-46
+Guest Geyser,Geyser,Budget,Low,Tier 2,1,2.6,0.4,0.42,2.9,258,41,0.53,0.5,0,0,169,19
+Bedroom Microwave,Microwave,Budget,Medium,Tier 3,2,4.8,0.3,0.46,6.2,312,37,0.62,0.47,0,0,195,49
+Guest AC,AC,Mid,Medium,Tier 1,5,2.8,5.7,0.16,2.8,128,31,0.62,0.34,0,0,105,36
+Office AC,AC,Budget,Medium,Tier 1,3,0.4,7.2,0.57,2.3,201,28,0.46,0.52,0,1,120,36
+Utility Washing Machine,Washing Machine,Mid,Low,Tier 2,2,5.1,1.9,0.64,2.4,131,32,0.64,0.55,2,0,202,-39
+Kitchen Inverter,Inverter,Budget,Medium,Tier 1,3,3.4,6.6,0.44,0.9,247,36,0.62,0.62,0,0,149,52
+Office Geyser,Geyser,Premium,Low,Tier 2,5,0.9,0.9,0.22,4.8,110,37,0.69,0.9,0,1,171,91
+Guest RO Pump,RO Pump,Mid,Low,Tier 1,4,1.4,1.6,0.44,1.0,235,36,0.48,0.62,1,1,71,113
+Hall Ceiling Fan,Ceiling Fan,Premium,Low,Tier 1,5,6.7,6.1,0.15,0.5,98,31,0.62,0.64,0,0,225,77
+Bedroom Water Purifier,Water Purifier,Budget,High,Tier 1,3,0.9,7.0,0.08,1.8,186,37,0.79,0.33,0,1,70,53
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,2,2.6,10.3,0.21,2.9,386,40,0.87,0.58,1,0,295,16
+Office AC,AC,Budget,Medium,Tier 1,2,12.0,6.8,0.2,0.0,427,37,0.77,0.45,0,0,105,-19
+Utility AC,AC,Mid,Medium,Tier 1,4,5.2,5.9,0.33,0.7,123,32,0.48,0.7,0,0,150,-27
+Guest Ceiling Fan,Ceiling Fan,Budget,High,Tier 3,1,6.1,12.9,0.75,2.0,402,27,0.67,0.62,1,0,203,-18
+Hall Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,3,3.0,10.1,0.21,0.0,155,27,0.56,0.36,1,0,217,93
+Kitchen Refrigerator,Refrigerator,Budget,High,Tier 1,1,0.8,24.0,0.05,2.4,142,28,0.65,0.62,0,1,89,215
+Kitchen Geyser,Geyser,Budget,Medium,Tier 1,2,4.3,0.6,0.55,1.1,156,34,0.53,0.71,1,0,186,-11
+Hall Geyser,Geyser,Budget,Low,Tier 1,2,1.5,1.5,0.2,0.8,294,35,0.41,0.67,0,1,199,33
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,1.4,10.0,0.4,0.6,176,24,0.58,0.3,0,0,365,24
+Main Geyser,Geyser,Budget,Medium,Tier 2,2,3.9,0.9,0.49,2.5,567,29,0.71,0.4,0,0,215,-60
+Utility Washing Machine,Washing Machine,Mid,High,Tier 1,4,1.6,1.1,0.23,0.6,257,33,0.65,0.45,1,1,63,184
+Utility Washing Machine,Washing Machine,Budget,High,Tier 3,2,3.6,2.3,0.65,2.5,299,27,0.67,0.51,1,0,63,92
+Guest Water Purifier,Water Purifier,Budget,Medium,Tier 3,1,2.2,5.9,0.68,3.6,376,35,0.65,0.5,1,0,10,72
+Office Microwave,Microwave,Mid,High,Tier 1,5,3.5,1.8,0.32,2.1,148,30,0.67,0.28,1,0,225,55
+Hall Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,5,2.5,10.2,0.28,1.7,292,28,0.68,0.56,0,0,282,141
+Living Room Water Purifier,Water Purifier,Budget,Medium,Tier 1,2,3.6,6.2,0.08,0.6,73,32,0.59,0.65,0,0,79,15
+Hall Refrigerator,Refrigerator,Mid,Medium,Tier 2,3,9.2,24.0,0.45,5.4,172,34,0.63,0.57,2,0,118,33
+Bedroom Refrigerator,Refrigerator,Premium,Low,Tier 1,3,6.2,17.4,0.06,0.9,167,27,0.83,0.77,0,0,233,-13
+Guest Air Purifier,Air Purifier,Mid,High,Tier 3,2,3.3,7.5,0.86,2.9,502,31,0.64,0.46,1,0,71,31
+Kitchen Ceiling Fan,Ceiling Fan,Premium,Low,Tier 3,4,8.2,6.7,0.56,5.2,568,35,0.63,0.52,0,0,363,-60
+Hall AC,AC,Mid,Medium,Tier 3,5,4.8,5.6,0.63,7.6,586,27,0.63,0.5,2,0,111,-18
+Main AC,AC,Budget,Medium,Tier 2,3,7.9,4.8,0.52,4.5,378,22,0.59,0.51,2,0,124,-54
+Utility Geyser,Geyser,Budget,Low,Tier 3,2,1.0,1.8,0.54,3.0,410,23,0.57,0.52,1,0,154,62
+Hall AC,AC,Mid,Low,Tier 1,5,1.6,3.8,0.27,0.1,292,29,0.65,0.68,0,1,175,39
+Utility Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 2,4,4.2,9.5,0.52,1.9,194,24,0.56,0.71,2,0,280,46
+Bedroom Washing Machine,Washing Machine,Mid,Low,Tier 1,3,3.2,0.6,0.22,1.4,54,30,0.6,0.73,0,0,111,119
+Office AC,AC,Budget,Medium,Tier 3,2,3.6,5.9,0.39,6.0,472,42,0.53,0.41,0,0,147,-50
+Office RO Pump,RO Pump,Mid,Medium,Tier 2,3,5.4,3.6,0.38,4.2,209,24,0.63,0.38,1,0,133,-60
+Living Room Refrigerator,Refrigerator,Budget,Low,Tier 3,3,4.2,18.1,0.53,5.8,412,30,0.69,0.51,0,0,275,-60
+Living Room Refrigerator,Refrigerator,Mid,Low,Tier 1,3,6.6,15.8,0.32,1.6,231,45,0.59,0.62,1,0,261,-60
+Living Room AC,AC,Mid,High,Tier 3,4,6.4,7.6,0.62,1.2,450,34,0.38,0.56,1,0,117,-53
+Hall AC,AC,Mid,High,Tier 2,3,1.7,7.2,0.6,2.4,423,30,0.69,0.4,0,0,38,97
+Office AC,AC,Premium,Low,Tier 2,5,0.4,4.8,0.57,3.5,412,31,0.63,0.91,0,1,178,22
+Hall AC,AC,Mid,High,Tier 3,4,1.6,8.0,0.46,2.7,443,35,0.5,0.59,1,0,65,73
+Hall Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,1.5,23.6,0.38,0.8,180,42,0.71,0.57,0,0,258,21
+Living Room AC,AC,Mid,Medium,Tier 1,3,3.8,6.0,0.41,0.9,230,29,0.45,0.49,0,0,106,7
+Hall Geyser,Geyser,Mid,High,Tier 2,5,3.8,1.7,0.6,3.1,254,27,0.75,0.68,0,0,59,131
+Bedroom Microwave,Microwave,Premium,High,Tier 1,4,3.1,1.7,0.33,0.7,202,24,0.61,0.62,1,0,148,177
+Office Washing Machine,Washing Machine,Budget,High,Tier 1,2,5.0,2.7,0.33,2.0,456,33,0.35,0.82,0,0,139,3
+Utility Washing Machine,Washing Machine,Mid,Medium,Tier 1,5,12.0,2.2,0.29,1.4,236,24,0.64,0.53,1,0,132,-33
+Kitchen Water Purifier,Water Purifier,Budget,Medium,Tier 1,1,3.0,3.4,0.31,1.1,261,29,0.57,0.76,0,0,62,42
+Utility Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 3,4,4.3,10.0,0.91,6.9,335,27,0.55,0.63,0,0,188,142
+Main Ceiling Fan,Ceiling Fan,Mid,Low,Tier 2,4,3.6,8.2,0.46,2.8,432,38,0.53,0.74,1,0,351,35
+Living Room AC,AC,Budget,Medium,Tier 1,2,2.3,6.8,0.22,0.9,288,29,0.6,0.46,0,0,158,-3
+Hall Refrigerator,Refrigerator,Budget,Low,Tier 2,2,5.4,15.7,0.5,3.8,404,34,0.56,0.5,1,0,79,69
+Living Room Refrigerator,Refrigerator,Budget,Medium,Tier 2,2,2.9,23.8,0.56,0.8,344,22,0.4,0.6,0,0,360,-60
+Guest Refrigerator,Refrigerator,Mid,Low,Tier 2,3,1.9,16.1,0.6,2.4,434,33,0.77,0.63,1,0,255,6
+Office Geyser,Geyser,Budget,Low,Tier 3,1,2.0,2.1,0.42,7.2,573,25,0.59,0.58,1,0,189,-45
+Bedroom Washing Machine,Washing Machine,Budget,Medium,Tier 3,1,6.7,1.9,0.86,5.0,454,29,0.53,0.39,2,0,122,-26
+Main AC,AC,Premium,Medium,Tier 1,5,5.3,5.5,0.39,1.6,210,45,0.48,0.76,1,0,102,-3
+Kitchen Washing Machine,Washing Machine,Mid,Medium,Tier 1,4,2.5,1.8,0.47,1.6,301,38,0.71,0.75,2,0,149,64
+Living Room Geyser,Geyser,Budget,Low,Tier 2,2,4.9,0.2,0.25,5.5,221,31,0.46,0.42,1,0,108,38
+Main AC,AC,Budget,Medium,Tier 2,2,3.6,5.3,0.61,1.7,241,45,0.64,0.57,1,0,77,-4
+Living Room Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 2,5,4.4,10.0,0.3,3.3,314,27,0.55,0.67,0,0,320,45
+Main AC,AC,Mid,High,Tier 2,3,2.2,8.3,0.41,3.0,128,39,0.56,0.57,1,0,40,63
+Bedroom RO Pump,RO Pump,Mid,Medium,Tier 2,3,1.5,1.3,0.56,1.7,411,23,0.49,0.56,0,1,109,38
+Hall AC,AC,Budget,Medium,Tier 1,3,2.9,5.8,0.17,1.3,133,31,0.55,0.46,1,0,91,42
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,1.8,10.6,0.24,1.1,178,24,0.62,0.52,0,1,163,224
+Utility RO Pump,RO Pump,Budget,High,Tier 1,3,1.7,2.4,0.14,0.8,201,34,0.65,0.57,0,1,116,60
+Utility Inverter,Inverter,Mid,High,Tier 1,5,1.1,7.9,0.39,1.5,224,32,0.53,0.59,0,0,81,197
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,3,0.4,10.0,0.21,0.1,189,30,0.61,0.74,0,1,151,240
+Main Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,1,2.5,11.0,0.45,3.3,313,39,0.73,0.62,0,0,220,108
+Bedroom Microwave,Microwave,Mid,Low,Tier 1,2,7.6,0.3,0.35,0.6,215,29,0.42,0.63,0,0,222,-12
+Living Room Ceiling Fan,Ceiling Fan,Premium,High,Tier 1,4,6.4,12.9,0.34,2.2,180,34,0.62,0.66,1,0,176,47
+Office AC,AC,Mid,Medium,Tier 2,4,10.0,6.5,0.48,0.1,235,37,0.51,0.45,0,0,107,-27
+Office Geyser,Geyser,Mid,Medium,Tier 3,5,1.6,0.7,0.64,8.6,550,23,0.49,0.74,0,0,137,86
+Kitchen Water Purifier,Water Purifier,Mid,High,Tier 1,5,5.6,6.4,0.15,1.0,50,28,0.65,0.48,1,0,55,26
+Living Room Ceiling Fan,Ceiling Fan,Budget,High,Tier 3,2,3.3,12.7,0.56,4.7,395,32,0.55,0.46,1,0,137,157
+Office Water Purifier,Water Purifier,Budget,Low,Tier 3,3,2.0,3.4,0.63,6.8,364,36,0.47,0.49,0,0,115,2
+Bedroom Washing Machine,Washing Machine,Mid,Low,Tier 2,4,7.0,1.8,0.46,4.4,366,41,0.78,0.51,1,0,170,-60
+Living Room Microwave,Microwave,Budget,Low,Tier 2,3,3.3,0.8,0.43,2.0,160,31,0.73,0.38,0,0,247,65
+Office Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,0.7,23.6,0.22,0.0,175,30,0.39,0.51,0,1,281,77
+Living Room AC,AC,Premium,Low,Tier 3,3,6.3,4.3,0.65,8.6,408,27,0.44,0.58,0,0,123,-50
+Utility Water Purifier,Water Purifier,Premium,High,Tier 1,3,4.7,7.4,0.35,1.5,316,34,0.69,0.66,1,0,77,-1
+Hall Washing Machine,Washing Machine,Budget,High,Tier 3,4,3.9,1.8,0.53,4.0,460,30,0.59,0.61,0,0,146,23
+Utility Refrigerator,Refrigerator,Budget,Medium,Tier 2,2,1.3,24.0,0.6,5.5,190,30,0.8,0.5,0,0,269,-31
+Living Room Washing Machine,Washing Machine,Budget,Medium,Tier 1,2,4.3,1.7,0.48,1.6,176,31,0.69,0.49,1,0,171,-9
+Office Washing Machine,Washing Machine,Budget,Medium,Tier 1,2,9.2,1.8,0.3,1.2,300,35,0.66,0.56,3,0,141,-42
+Hall Washing Machine,Washing Machine,Budget,Low,Tier 2,2,4.6,0.3,0.34,0.3,188,29,0.5,0.58,0,0,172,17
+Main Washing Machine,Washing Machine,Budget,High,Tier 2,3,1.0,3.2,0.28,2.6,311,27,0.68,0.46,0,1,98,128
+Kitchen Microwave,Microwave,Mid,Low,Tier 1,2,4.8,0.2,0.26,0.0,219,35,0.47,0.71,1,0,94,226
+Hall Refrigerator,Refrigerator,Mid,Low,Tier 2,3,4.6,17.4,0.44,2.0,278,15,0.78,0.4,1,0,294,-60
+Kitchen RO Pump,RO Pump,Premium,Medium,Tier 3,5,6.0,2.1,0.39,3.8,600,28,0.67,0.79,0,0,103,-25
+Utility RO Pump,RO Pump,Budget,Low,Tier 2,2,4.5,1.4,0.4,1.6,275,25,0.52,0.5,1,0,151,-60
+Living Room Water Purifier,Water Purifier,Budget,Medium,Tier 2,1,1.7,5.7,0.59,0.0,369,39,0.72,0.49,0,0,74,37
+Guest Washing Machine,Washing Machine,Budget,High,Tier 1,1,3.8,2.9,0.06,1.0,151,29,0.89,0.47,1,0,128,-2
+Living Room Geyser,Geyser,Budget,High,Tier 3,2,3.0,2.1,0.62,5.3,483,29,0.59,0.3,2,0,55,47
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,4.1,10.5,0.24,0.3,298,32,0.69,0.35,0,0,148,113
+Kitchen Microwave,Microwave,Premium,High,Tier 3,3,7.2,0.6,0.6,3.6,349,28,0.57,0.56,2,0,40,138
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,2.2,10.0,0.49,0.7,215,30,0.63,0.62,0,0,224,151
+Hall Geyser,Geyser,Budget,High,Tier 2,3,11.0,1.6,0.44,6.2,222,33,0.44,0.38,4,0,73,37
+Utility Microwave,Microwave,Mid,Medium,Tier 1,5,4.8,1.1,0.28,1.4,117,29,0.62,0.41,1,0,168,130
+Utility Refrigerator,Refrigerator,Mid,Low,Tier 1,5,6.3,16.4,0.38,1.6,313,29,0.63,0.49,0,0,265,-60
+Office Air Purifier,Air Purifier,Mid,High,Tier 3,3,5.8,8.7,0.65,4.9,354,26,0.84,0.45,1,0,58,5
+Living Room Refrigerator,Refrigerator,Budget,Medium,Tier 2,2,4.7,23.8,0.47,1.6,55,25,0.4,0.46,1,0,106,66
+Bedroom Microwave,Microwave,Mid,Low,Tier 2,5,5.3,0.4,0.5,5.5,514,32,0.59,0.53,0,0,420,-60
+Living Room Ceiling Fan,Ceiling Fan,Budget,Low,Tier 3,3,0.2,7.5,0.82,5.1,324,34,0.77,0.57,0,1,289,132
+Living Room AC,AC,Budget,Medium,Tier 3,2,5.8,6.0,0.75,2.8,390,23,0.59,0.6,0,0,68,4
+Bedroom Geyser,Geyser,Mid,Medium,Tier 3,3,1.8,1.3,0.55,6.4,600,37,0.6,0.74,0,0,101,83
+Main AC,AC,Premium,Medium,Tier 1,4,3.5,6.0,0.48,0.4,207,37,0.52,0.56,0,0,97,33
+Hall Air Purifier,Air Purifier,Budget,High,Tier 2,2,4.7,8.3,0.38,5.8,302,38,0.51,0.4,0,0,64,27
+Main AC,AC,Mid,Medium,Tier 3,4,7.4,5.6,0.62,8.1,273,34,0.4,0.58,0,0,144,-60
+Bedroom RO Pump,RO Pump,Budget,Medium,Tier 1,1,1.8,2.4,0.32,1.2,73,36,0.54,0.5,0,0,94,55
+Main AC,AC,Budget,Medium,Tier 1,4,2.6,6.0,0.26,1.8,205,45,0.5,0.65,0,0,162,-20
+Bedroom Inverter,Inverter,Budget,High,Tier 3,2,2.8,8.3,0.84,2.4,464,30,0.63,0.47,0,0,100,65
+Office Ceiling Fan,Ceiling Fan,Mid,Low,Tier 2,4,4.2,6.9,0.4,3.9,354,26,0.53,0.74,1,0,331,33
+Utility Geyser,Geyser,Budget,Low,Tier 2,2,3.0,2.1,0.43,1.8,267,23,0.56,0.63,1,0,211,-14
+Bedroom Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,4,5.3,9.9,0.78,6.7,422,43,0.57,0.63,1,0,321,-53
+Hall Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,3,0.7,9.9,0.38,2.8,118,43,0.61,0.45,0,1,329,105
+Kitchen RO Pump,RO Pump,Premium,High,Tier 2,3,3.3,3.1,0.27,1.2,371,26,0.56,0.69,0,0,66,44
+Guest Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,9.8,23.2,0.31,1.0,235,28,0.49,0.56,2,0,192,-52
+Kitchen Geyser,Geyser,Budget,High,Tier 2,3,3.0,1.3,0.3,1.4,537,30,0.63,0.32,0,0,22,104
+Bedroom AC,AC,Budget,Medium,Tier 1,3,4.8,5.7,0.17,1.4,221,39,0.75,0.73,2,0,96,-1
+Office Geyser,Geyser,Budget,Low,Tier 3,2,6.6,1.7,0.25,2.5,307,24,0.64,0.54,1,0,215,-60
+Office Refrigerator,Refrigerator,Premium,Low,Tier 3,5,4.7,16.8,0.26,5.3,414,20,0.55,0.61,2,0,307,-60
+Main Geyser,Geyser,Budget,Low,Tier 1,2,11.6,0.8,0.08,1.0,190,45,0.61,0.71,0,0,156,-60
+Bedroom Geyser,Geyser,Mid,Medium,Tier 1,2,3.9,2.2,0.5,2.3,259,34,0.37,0.52,1,0,196,-29
+Utility Water Purifier,Water Purifier,Budget,Medium,Tier 3,1,5.5,5.9,0.27,5.1,423,35,0.6,0.23,0,0,68,-9
+Guest Geyser,Geyser,Mid,Medium,Tier 1,3,4.3,2.3,0.18,0.0,107,31,0.57,0.72,1,0,99,65
+Hall Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,3,8.5,9.5,0.43,4.3,140,35,0.51,0.4,0,0,199,-24
+Hall Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,2.7,9.7,0.54,1.4,349,23,0.53,0.53,1,0,152,215
+Guest Water Purifier,Water Purifier,Premium,Medium,Tier 2,5,12.0,6.1,0.56,0.0,472,27,0.57,0.72,0,0,92,-31
+Bedroom Geyser,Geyser,Budget,Medium,Tier 1,1,2.2,1.6,0.21,0.3,227,33,0.74,0.6,0,0,140,49
+Main RO Pump,RO Pump,Mid,Medium,Tier 2,5,10.3,2.3,0.46,2.2,409,18,0.75,0.65,2,0,114,-40
+Utility AC,AC,Budget,Medium,Tier 1,1,1.6,6.4,0.28,0.9,311,30,0.51,0.62,0,1,89,93
+Living Room AC,AC,Mid,Medium,Tier 2,4,5.6,6.6,0.45,3.3,349,30,0.56,0.62,0,0,101,-4
+Office AC,AC,Premium,Medium,Tier 1,5,3.6,5.7,0.32,0.8,147,30,0.56,0.66,1,0,33,123
+Bedroom Microwave,Microwave,Mid,Medium,Tier 2,4,6.6,0.7,0.51,3.7,341,29,0.72,0.59,1,0,261,-32
+Hall Washing Machine,Washing Machine,Mid,Medium,Tier 2,4,4.9,2.4,0.37,2.4,453,26,0.64,0.37,0,0,145,-15
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,3,6.3,9.3,0.44,0.1,268,21,0.63,0.74,0,0,153,99
+Living Room Microwave,Microwave,Budget,Medium,Tier 1,1,1.6,0.6,0.52,0.0,287,33,0.68,0.38,0,1,226,135
+Hall Washing Machine,Washing Machine,Budget,Low,Tier 1,1,0.9,0.6,0.26,0.2,178,30,0.55,0.51,1,1,162,98
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,3,1.4,9.4,0.56,0.6,202,24,0.78,0.44,0,1,362,31
+Utility Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,2,1.3,12.7,0.24,0.7,209,32,0.62,0.51,0,0,117,240
+Living Room Refrigerator,Refrigerator,Budget,Low,Tier 3,2,1.5,17.1,0.62,3.8,414,30,0.52,0.45,0,0,265,-9
+Bedroom Washing Machine,Washing Machine,Budget,High,Tier 2,2,2.3,2.1,0.43,0.0,448,29,0.59,0.44,0,0,70,112
+Guest Washing Machine,Washing Machine,Budget,Low,Tier 3,3,2.3,0.9,0.61,4.5,138,19,0.77,0.59,1,0,145,81
+Hall AC,AC,Budget,Medium,Tier 3,3,3.7,6.0,0.79,7.1,424,36,0.57,0.48,2,0,111,-19
+Living Room AC,AC,Budget,Medium,Tier 1,3,1.9,5.3,0.28,1.7,213,25,0.73,0.49,0,0,96,62
+Bedroom RO Pump,RO Pump,Premium,Low,Tier 2,5,2.0,2.0,0.28,3.7,169,32,0.54,0.68,1,0,120,51
+Kitchen Water Purifier,Water Purifier,Mid,High,Tier 3,3,3.1,7.2,0.5,2.1,501,27,0.53,0.65,0,0,64,22
+Living Room Washing Machine,Washing Machine,Budget,Medium,Tier 2,1,7.2,1.8,0.42,4.6,240,30,0.7,0.61,1,0,119,-18
+Hall Air Purifier,Air Purifier,Mid,High,Tier 2,4,2.6,7.7,0.48,4.7,281,39,0.52,0.41,1,0,86,41
+Guest Geyser,Geyser,Mid,Medium,Tier 2,4,3.5,1.7,0.34,4.1,523,35,0.72,0.47,0,0,116,39
+Guest RO Pump,RO Pump,Budget,High,Tier 1,2,3.9,2.0,0.22,1.2,311,39,0.66,0.61,0,0,70,17
+Office Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,2,1.7,13.3,0.48,3.5,383,34,0.52,0.54,0,0,195,185
+Guest Water Purifier,Water Purifier,Budget,Medium,Tier 3,2,2.8,6.9,0.65,3.0,466,34,0.61,0.32,0,0,82,14
+Main Washing Machine,Washing Machine,Budget,Low,Tier 3,2,2.1,1.2,0.76,8.0,400,21,0.55,0.54,0,0,211,-12
+Guest Inverter,Inverter,Mid,Medium,Tier 1,3,6.7,5.9,0.23,0.0,400,30,0.66,0.49,0,0,169,-29
+Office Air Purifier,Air Purifier,Premium,Medium,Tier 2,4,6.4,6.4,0.52,2.0,408,31,0.85,0.86,0,0,103,-9
+Guest Inverter,Inverter,Budget,High,Tier 1,2,2.0,8.8,0.28,1.4,153,39,0.58,0.61,0,0,103,117
+Guest AC,AC,Mid,Medium,Tier 3,5,3.5,6.6,0.52,4.0,252,29,0.68,0.36,0,0,68,43
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,5.5,8.7,0.29,2.2,271,34,0.62,0.49,0,0,129,122
+Hall Microwave,Microwave,Mid,Low,Tier 3,4,4.5,0.8,0.61,2.0,413,33,0.62,0.43,0,0,140,167
+Kitchen AC,AC,Mid,Medium,Tier 3,4,4.9,7.5,0.38,4.8,249,39,0.6,0.52,0,0,159,-60
+Utility Geyser,Geyser,Budget,High,Tier 1,1,1.7,2.3,0.16,0.0,259,31,0.52,0.53,0,1,30,160
+Living Room Microwave,Microwave,Budget,Low,Tier 1,3,10.1,0.2,0.38,1.5,196,37,0.66,0.41,0,0,401,-60
+Office AC,AC,Mid,High,Tier 3,4,2.3,8.0,0.53,5.1,484,22,0.59,0.33,0,0,57,78
+Office Water Purifier,Water Purifier,Premium,High,Tier 1,5,2.2,5.7,0.32,1.5,260,22,0.51,0.82,0,0,79,64
+Hall Ceiling Fan,Ceiling Fan,Budget,Low,Tier 2,1,1.2,7.7,0.54,0.0,253,18,0.74,0.53,0,0,91,240
+Living Room Refrigerator,Refrigerator,Budget,Low,Tier 3,3,3.2,16.2,0.56,5.5,496,37,0.63,0.46,0,0,222,-15
+Bedroom Water Purifier,Water Purifier,Budget,Medium,Tier 2,4,7.6,5.0,0.39,2.6,265,36,0.59,0.53,2,0,112,-54
+Office Water Purifier,Water Purifier,Mid,Medium,Tier 1,2,4.5,4.5,0.39,1.1,181,37,0.78,0.53,0,0,94,8
+Hall Washing Machine,Washing Machine,Mid,Low,Tier 2,3,3.4,0.9,0.68,4.2,261,28,0.4,0.57,0,0,157,52
+Office RO Pump,RO Pump,Mid,High,Tier 1,3,6.1,4.1,0.29,0.8,322,29,0.77,0.9,0,0,28,45
+Guest Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,4,7.5,10.1,0.15,3.8,386,31,0.51,0.64,0,0,137,89
+Bedroom AC,AC,Premium,High,Tier 1,5,6.3,7.5,0.14,1.2,344,41,0.65,0.72,1,0,110,-18
+Utility Inverter,Inverter,Mid,High,Tier 1,3,0.6,7.1,0.32,1.6,381,42,0.55,0.54,0,1,103,168
+Hall Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,3,6.1,11.9,0.47,1.0,154,37,0.51,0.21,0,0,171,24
+Living Room Refrigerator,Refrigerator,Mid,Medium,Tier 3,3,5.0,23.2,1.0,5.0,69,34,0.78,0.63,0,0,209,-60
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,1.9,10.1,0.14,0.6,314,40,0.84,0.64,0,0,138,226
+Bedroom AC,AC,Budget,Medium,Tier 3,2,5.0,6.6,0.53,5.7,379,30,0.59,0.38,0,0,115,-37
+Main Inverter,Inverter,Premium,Low,Tier 2,4,7.7,3.9,0.31,2.1,225,30,0.66,0.53,1,0,167,-54
+Guest Microwave,Microwave,Mid,Medium,Tier 3,4,2.4,1.5,0.57,3.6,349,31,0.63,0.36,0,0,255,128
+Utility Microwave,Microwave,Premium,Low,Tier 3,4,6.6,0.2,0.75,5.8,370,26,0.83,0.7,3,0,239,-34
+Living Room AC,AC,Budget,Medium,Tier 3,2,4.6,5.9,0.81,3.8,576,31,0.37,0.44,2,0,52,17
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Low,Tier 3,5,0.2,6.4,0.82,1.8,439,25,0.67,0.58,0,1,253,172
+Guest AC,AC,Mid,Medium,Tier 1,4,3.6,6.6,0.13,0.0,336,38,0.53,0.61,1,0,123,21
+Kitchen Refrigerator,Refrigerator,Budget,Low,Tier 3,3,4.5,18.1,0.6,6.9,479,35,0.34,0.57,1,0,270,-60
+Guest AC,AC,Budget,Medium,Tier 2,2,2.9,4.9,0.36,1.8,286,41,0.58,0.54,0,0,103,16
+Bedroom Ceiling Fan,Ceiling Fan,Mid,High,Tier 2,4,4.7,12.8,0.42,3.4,277,22,0.84,0.65,2,0,224,4
+Bedroom Refrigerator,Refrigerator,Budget,Low,Tier 3,2,3.3,17.6,0.51,3.4,487,43,0.54,0.2,2,0,225,-60
+Main RO Pump,RO Pump,Premium,High,Tier 3,5,12.0,2.4,0.36,3.4,518,23,0.71,0.5,2,0,73,7
+Guest Microwave,Microwave,Budget,High,Tier 2,2,2.8,1.1,0.63,2.6,430,25,0.76,0.46,1,0,149,129
+Bedroom AC,AC,Budget,Medium,Tier 2,1,2.0,6.7,0.34,4.4,291,28,0.62,0.63,1,0,133,-1
+Hall AC,AC,Mid,Medium,Tier 2,3,6.4,6.0,0.36,4.6,339,40,0.63,0.78,0,0,112,-33
+Hall AC,AC,Budget,Medium,Tier 1,1,3.0,6.3,0.47,1.0,273,33,0.41,0.53,0,0,85,45
+Living Room Geyser,Geyser,Premium,Low,Tier 1,5,3.5,2.1,0.12,2.8,185,31,0.53,0.68,0,0,86,158
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,5,3.2,11.2,0.35,0.7,118,27,0.73,0.37,1,0,314,32
+Main Refrigerator,Refrigerator,Budget,Low,Tier 1,3,6.2,16.8,0.41,1.6,147,24,0.63,0.65,0,0,184,-7
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,3,1.5,12.7,0.46,0.5,198,39,0.66,0.53,0,1,179,217
+Kitchen AC,AC,Mid,High,Tier 3,5,6.6,7.2,0.66,2.1,499,37,0.64,0.86,0,0,133,-60
+Main Ceiling Fan,Ceiling Fan,Mid,High,Tier 2,4,5.3,13.6,0.55,2.5,458,40,0.88,0.46,2,0,219,-18
+Utility RO Pump,RO Pump,Mid,Medium,Tier 3,3,11.0,1.7,0.65,4.2,257,34,0.57,0.75,2,0,144,-60
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,4.2,9.8,0.41,1.2,254,16,0.81,0.64,0,0,194,139
+Bedroom Microwave,Microwave,Mid,High,Tier 1,4,1.6,0.8,0.39,2.2,188,25,0.64,0.48,0,0,234,162
+Guest Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,1,4.2,6.7,0.23,1.4,292,35,0.82,0.58,0,0,294,-24
+Main AC,AC,Mid,Low,Tier 1,4,4.6,4.4,0.35,1.0,172,30,0.47,0.69,0,0,143,-6
+Guest Refrigerator,Refrigerator,Premium,Medium,Tier 3,5,8.1,24.0,0.33,1.9,368,29,0.64,0.62,0,0,313,-60
+Guest AC,AC,Mid,Medium,Tier 1,3,1.6,5.9,0.21,0.0,93,25,0.57,0.7,0,1,93,95
+Hall Water Purifier,Water Purifier,Mid,Medium,Tier 2,3,1.0,4.7,0.66,3.1,373,38,0.64,0.65,0,1,77,52
+Guest Air Purifier,Air Purifier,Budget,Low,Tier 3,2,4.3,4.8,0.59,0.1,401,35,0.77,0.52,1,0,80,44
+Main Microwave,Microwave,Mid,Medium,Tier 3,4,11.3,0.7,0.27,4.5,342,35,0.67,0.5,2,0,298,-60
+Office Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 1,5,5.8,10.9,0.54,0.4,197,28,0.77,0.61,0,0,193,91
+Office AC,AC,Budget,Low,Tier 1,3,6.0,4.3,0.4,0.6,321,33,0.54,0.54,0,0,169,-60
+Kitchen Air Purifier,Air Purifier,Budget,Low,Tier 1,2,1.2,4.1,0.31,2.0,130,24,0.52,0.57,0,0,54,114
+Office Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,3.8,22.9,0.26,0.4,144,31,0.62,0.37,0,0,225,14
+Main Refrigerator,Refrigerator,Mid,High,Tier 1,4,8.2,24.0,0.47,1.0,333,17,0.62,0.62,2,0,115,16
+Guest Air Purifier,Air Purifier,Mid,Medium,Tier 2,4,4.7,4.9,0.61,1.5,328,23,0.6,0.54,0,0,110,1
+Hall Inverter,Inverter,Budget,Medium,Tier 3,1,0.9,6.2,0.85,5.0,500,30,0.5,0.29,0,1,153,34
+Office Geyser,Geyser,Budget,High,Tier 2,3,3.8,1.1,0.52,2.7,364,45,0.76,0.46,1,0,80,38
+Guest AC,AC,Mid,Medium,Tier 2,4,5.6,6.8,0.37,2.5,316,21,0.58,0.51,1,0,90,6
+Office Geyser,Geyser,Mid,High,Tier 1,4,3.5,2.0,0.25,1.8,189,25,0.79,0.83,0,0,70,142
+Kitchen AC,AC,Mid,Medium,Tier 3,5,1.8,5.9,0.56,1.5,520,33,0.62,0.53,0,0,129,30
+Bedroom Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,6.6,9.5,0.2,0.0,448,43,0.7,0.67,1,0,157,89
+Kitchen Air Purifier,Air Purifier,Mid,Low,Tier 3,3,2.7,4.6,0.71,2.2,550,33,0.69,0.49,0,0,103,34
+Guest Refrigerator,Refrigerator,Mid,Low,Tier 3,2,5.0,16.3,0.65,4.8,278,36,0.52,0.28,2,0,266,-60
+Bedroom AC,AC,Mid,High,Tier 1,2,3.7,7.2,0.29,1.4,337,30,0.66,0.68,1,0,116,-6
+Living Room Refrigerator,Refrigerator,Mid,High,Tier 1,3,2.6,24.0,0.32,0.0,188,29,0.85,0.52,0,0,144,117
+Kitchen Inverter,Inverter,Mid,High,Tier 1,4,12.0,8.0,0.26,1.3,152,32,0.65,0.56,3,0,106,-1
+Utility Water Purifier,Water Purifier,Budget,High,Tier 2,1,2.4,6.4,0.7,5.0,301,28,0.73,0.37,1,0,63,18
+Bedroom Ceiling Fan,Ceiling Fan,Budget,Low,Tier 3,1,3.9,7.4,0.35,3.8,520,36,0.7,0.46,0,0,103,163
+Bedroom Microwave,Microwave,Mid,High,Tier 1,3,3.7,0.8,0.11,2.2,269,22,0.66,0.73,1,0,110,171
+Office Geyser,Geyser,Premium,Medium,Tier 3,5,4.2,1.7,0.78,5.2,389,37,0.64,0.76,0,0,113,57
+Office AC,AC,Mid,High,Tier 2,4,11.6,7.3,0.47,4.6,412,32,0.69,0.74,2,0,60,36
+Utility RO Pump,RO Pump,Budget,Low,Tier 1,2,5.6,3.0,0.45,1.9,233,31,0.71,0.76,0,0,60,37
+Bedroom Washing Machine,Washing Machine,Mid,Medium,Tier 1,3,2.6,1.5,0.35,0.7,168,22,0.46,0.35,0,0,179,51
+Office Geyser,Geyser,Budget,High,Tier 2,1,9.4,2.9,0.57,3.7,242,26,0.65,0.36,0,0,104,-17
+Kitchen Microwave,Microwave,Mid,High,Tier 2,2,6.2,0.7,0.42,2.0,365,39,0.6,0.33,4,0,183,-42
+Bedroom Microwave,Microwave,Mid,Medium,Tier 2,3,2.6,1.1,0.62,5.0,311,31,0.57,0.63,2,0,183,148
+Kitchen RO Pump,RO Pump,Mid,Medium,Tier 1,2,8.5,2.9,0.21,0.8,96,34,0.78,0.52,1,0,98,-27
+Kitchen AC,AC,Mid,Medium,Tier 2,3,1.2,6.7,0.5,3.2,413,27,0.53,0.49,1,1,119,44
+Guest Water Purifier,Water Purifier,Budget,High,Tier 1,4,1.5,6.0,0.24,2.5,177,32,0.45,0.52,0,0,53,81
+Hall Washing Machine,Washing Machine,Budget,Medium,Tier 3,2,0.8,2.4,0.68,5.6,600,24,0.72,0.5,0,1,160,31
+Bedroom Water Purifier,Water Purifier,Premium,Medium,Tier 1,5,0.5,6.1,0.51,0.6,94,33,0.45,0.57,0,1,58,101
+Office AC,AC,Mid,Medium,Tier 1,3,8.1,5.8,0.29,0.0,204,34,0.39,0.45,2,0,106,-39
+Kitchen AC,AC,Mid,Medium,Tier 2,3,4.3,6.0,0.42,0.3,243,34,0.73,0.55,2,0,139,-46
+Hall Refrigerator,Refrigerator,Budget,Medium,Tier 2,3,0.9,23.7,0.56,3.1,213,27,0.64,0.64,0,1,266,61
+Living Room Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,3.6,1.6,0.41,2.3,266,30,0.68,0.5,2,0,199,-51
+Office Water Purifier,Water Purifier,Budget,High,Tier 2,2,6.8,7.5,0.56,0.8,515,35,0.57,0.41,3,0,63,-18
+Kitchen Geyser,Geyser,Budget,High,Tier 3,4,2.1,1.3,0.64,5.9,437,31,0.45,0.2,0,0,97,57
+Kitchen Microwave,Microwave,Budget,High,Tier 2,2,2.9,0.2,0.18,3.5,233,30,0.48,0.61,0,0,151,192
+Utility Washing Machine,Washing Machine,Premium,Medium,Tier 2,4,12.0,2.8,0.2,2.3,119,43,0.59,0.61,3,0,61,49
+Main Washing Machine,Washing Machine,Mid,Medium,Tier 2,4,3.1,2.2,0.28,4.6,131,26,0.47,0.41,0,0,82,139
+Office Refrigerator,Refrigerator,Budget,High,Tier 1,1,1.0,24.0,0.16,0.0,172,38,0.66,0.34,1,1,136,95
+Hall Geyser,Geyser,Budget,High,Tier 2,1,2.5,1.7,0.47,1.9,250,25,0.56,0.33,0,0,93,45
+Hall Washing Machine,Washing Machine,Budget,Medium,Tier 1,1,0.9,1.9,0.12,1.4,200,36,0.64,0.43,0,1,203,47
+Bedroom AC,AC,Mid,Medium,Tier 2,5,5.9,5.6,0.15,0.9,70,36,0.64,0.52,1,0,144,-36
+Office Washing Machine,Washing Machine,Budget,High,Tier 1,3,1.8,2.4,0.23,1.6,212,29,0.67,0.4,0,1,83,142
+Office Water Purifier,Water Purifier,Mid,Medium,Tier 3,3,1.8,3.9,0.83,6.7,543,25,0.68,0.52,0,0,96,0
+Office Refrigerator,Refrigerator,Mid,High,Tier 2,3,12.0,24.0,0.43,0.0,499,20,0.58,0.52,3,0,123,-3
+Kitchen Geyser,Geyser,Budget,Low,Tier 3,3,1.3,1.2,0.67,7.4,193,28,0.64,0.72,0,0,194,55
+Hall Geyser,Geyser,Mid,Medium,Tier 2,5,1.1,1.5,0.64,3.2,232,35,0.65,0.35,1,0,160,75
+Utility Air Purifier,Air Purifier,Premium,Medium,Tier 1,4,1.5,5.8,0.16,0.6,143,26,0.33,0.77,0,1,124,44
+Living Room Microwave,Microwave,Budget,Low,Tier 3,2,6.9,0.2,0.95,1.7,437,33,0.7,0.47,2,0,247,-60
+Hall Microwave,Microwave,Budget,High,Tier 2,3,5.4,1.2,0.28,3.9,186,23,0.64,0.38,0,0,231,-4
+Hall Washing Machine,Washing Machine,Premium,Medium,Tier 3,5,2.4,1.1,0.52,2.1,600,31,0.69,0.66,0,0,58,140
+Kitchen Ceiling Fan,Ceiling Fan,Premium,Low,Tier 2,5,2.3,7.3,0.68,3.2,325,25,0.47,0.79,1,0,410,28
+Office Geyser,Geyser,Mid,High,Tier 2,3,5.1,3.2,0.39,0.8,306,32,0.58,0.56,2,0,95,20
+Living Room Water Purifier,Water Purifier,Mid,High,Tier 3,3,4.4,7.4,0.97,4.5,600,29,0.49,0.67,1,0,58,4
+Kitchen Microwave,Microwave,Budget,High,Tier 2,2,3.3,0.2,0.66,3.8,318,25,0.71,0.24,1,0,64,166
+Bedroom Washing Machine,Washing Machine,Mid,Medium,Tier 1,3,5.5,1.5,0.24,0.6,256,28,0.45,0.5,2,0,124,8
+Utility Water Purifier,Water Purifier,Mid,High,Tier 2,5,1.5,6.8,0.67,4.7,237,26,0.51,0.73,0,1,82,79
+Living Room Air Purifier,Air Purifier,Budget,Medium,Tier 2,1,1.9,6.0,0.17,3.3,169,24,0.68,0.61,0,1,78,74
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,4,5.7,9.2,0.58,2.4,347,38,0.54,0.56,1,0,286,-7
+Office RO Pump,RO Pump,Premium,Low,Tier 1,5,4.6,2.0,0.33,0.0,417,30,0.51,0.9,1,0,121,11
+Utility Water Purifier,Water Purifier,Mid,Medium,Tier 2,5,3.8,5.0,0.38,1.3,390,19,0.73,0.32,0,0,102,-13
+Hall Geyser,Geyser,Budget,High,Tier 3,3,12.0,3.1,0.51,4.4,453,28,0.73,0.55,3,0,102,-12
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,3,6.3,9.8,0.3,4.9,213,37,0.71,0.63,1,0,166,38
+Kitchen Washing Machine,Washing Machine,Premium,Medium,Tier 2,3,2.5,2.5,0.52,5.2,420,27,0.72,0.62,1,0,143,52
+Kitchen Ceiling Fan,Ceiling Fan,Premium,High,Tier 2,4,2.0,12.2,0.43,1.7,171,41,0.59,0.95,0,0,263,167
+Main Water Purifier,Water Purifier,Mid,Medium,Tier 1,2,4.8,4.4,0.51,0.5,79,27,0.6,0.62,3,0,89,-12
+Kitchen AC,AC,Mid,Medium,Tier 2,5,8.1,6.4,0.42,3.6,259,35,0.54,0.29,2,0,99,-36
+Living Room AC,AC,Mid,High,Tier 1,5,0.7,8.5,0.15,1.6,396,38,0.64,0.65,0,1,131,75
+Hall Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,1,4.6,12.4,0.37,2.0,391,35,0.56,0.46,3,0,239,-54
+Living Room AC,AC,Budget,High,Tier 2,1,2.9,7.8,0.58,4.4,270,24,0.57,0.64,0,0,96,8
+Bedroom Refrigerator,Refrigerator,Budget,High,Tier 2,2,4.3,24.0,0.43,1.2,246,26,0.69,0.57,2,0,158,8
+Utility Washing Machine,Washing Machine,Budget,High,Tier 3,2,1.0,2.2,0.98,1.4,223,39,0.76,0.38,0,0,130,71
+Guest Refrigerator,Refrigerator,Mid,High,Tier 1,4,8.0,24.0,0.13,1.5,227,27,0.67,0.78,3,0,178,-46
+Guest Washing Machine,Washing Machine,Budget,Medium,Tier 1,1,9.5,1.5,0.49,1.2,235,38,0.84,0.66,1,0,45,52
+Bedroom Air Purifier,Air Purifier,Budget,Low,Tier 3,3,5.9,4.1,0.78,0.5,515,29,0.54,0.35,1,0,126,-48
+Kitchen AC,AC,Mid,Medium,Tier 1,4,10.7,5.3,0.24,0.0,302,33,0.4,0.58,2,0,97,-22
+Bedroom Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,2,2.8,12.6,0.39,0.0,202,24,0.71,0.61,0,0,148,167
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,1,4.5,11.1,0.15,1.4,270,28,0.53,0.51,1,0,219,22
+Main Washing Machine,Washing Machine,Mid,High,Tier 2,5,6.0,2.4,0.61,2.3,243,27,0.59,0.51,0,0,54,90
+Kitchen AC,AC,Budget,Low,Tier 3,2,4.8,3.6,0.7,5.6,484,33,0.41,0.45,0,0,56,17
+Guest Geyser,Geyser,Mid,Medium,Tier 3,3,3.1,1.3,0.56,2.3,359,33,0.51,0.37,0,0,178,-21
+Hall AC,AC,Premium,Medium,Tier 2,4,3.3,5.0,0.53,3.4,371,35,0.44,0.43,0,0,117,4
+Guest Washing Machine,Washing Machine,Budget,Medium,Tier 1,3,8.9,1.2,0.41,1.2,254,29,0.57,0.58,1,0,35,62
+Living Room Inverter,Inverter,Premium,Low,Tier 1,5,3.7,5.0,0.16,1.6,226,26,0.57,0.51,1,0,157,80
+Main Inverter,Inverter,Premium,Low,Tier 2,5,7.8,4.1,0.45,1.8,407,33,0.63,0.58,1,0,245,-60
+Bedroom Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,4,3.5,14.1,0.26,0.4,79,26,0.77,0.39,0,0,160,137
+Kitchen Washing Machine,Washing Machine,Mid,Medium,Tier 1,5,7.7,1.7,0.41,0.0,124,38,0.7,0.4,1,0,196,-60
+Utility Microwave,Microwave,Mid,Low,Tier 1,3,4.0,0.4,0.18,0.7,196,31,0.43,0.65,0,0,388,-17
+Office Air Purifier,Air Purifier,Mid,Low,Tier 1,4,5.7,4.6,0.49,1.8,90,30,0.69,0.57,1,0,65,41
+Hall Washing Machine,Washing Machine,Mid,Medium,Tier 2,3,2.2,0.2,0.2,4.5,275,35,0.63,0.52,1,0,134,73
+Bedroom Microwave,Microwave,Budget,Low,Tier 2,2,4.5,0.5,0.65,0.7,279,32,0.61,0.34,1,0,251,13
+Utility AC,AC,Premium,High,Tier 1,5,2.2,7.8,0.05,0.9,338,22,0.62,0.67,0,0,43,140
+Kitchen Refrigerator,Refrigerator,Mid,High,Tier 2,5,2.7,24.0,0.62,4.9,336,26,0.64,0.6,1,0,79,156
+Bedroom Geyser,Geyser,Mid,Low,Tier 3,4,2.9,1.6,0.44,8.0,544,38,0.54,0.49,1,0,120,38
+Kitchen Refrigerator,Refrigerator,Budget,Medium,Tier 2,2,3.3,23.3,0.12,1.9,353,33,0.6,0.6,0,0,154,99
+Bedroom Refrigerator,Refrigerator,Budget,Low,Tier 3,3,7.1,17.5,0.52,6.8,356,22,0.76,0.57,1,0,261,-60
+Main Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,5,2.6,9.8,0.64,3.9,335,34,0.54,0.52,0,0,310,109
+Bedroom Inverter,Inverter,Mid,High,Tier 3,4,4.2,7.3,0.36,6.2,508,29,0.5,0.28,1,0,134,29
+Bedroom Geyser,Geyser,Budget,Medium,Tier 1,1,7.7,1.6,0.36,0.0,327,27,0.61,0.46,0,0,158,-60
+Guest Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,2,5.6,12.9,0.05,1.8,208,25,0.48,0.54,0,0,161,69
+Living Room Inverter,Inverter,Budget,Low,Tier 1,3,0.7,5.1,0.28,0.0,72,38,0.41,0.46,1,1,228,69
+Office AC,AC,Mid,Medium,Tier 2,4,1.0,6.2,0.42,3.0,131,20,0.58,0.42,0,0,98,57
+Guest Water Purifier,Water Purifier,Budget,Medium,Tier 1,3,4.9,5.1,0.29,0.0,191,27,0.79,0.56,0,0,66,32
+Office Washing Machine,Washing Machine,Premium,Medium,Tier 1,5,2.5,2.3,0.53,1.8,50,33,0.62,0.95,0,0,224,47
+Living Room AC,AC,Budget,High,Tier 3,2,0.9,8.5,0.54,3.9,600,41,0.64,0.39,1,1,21,114
+Bedroom Air Purifier,Air Purifier,Budget,Low,Tier 1,2,2.4,4.7,0.34,0.1,274,35,0.36,0.55,0,0,46,102
+Utility Water Purifier,Water Purifier,Budget,High,Tier 1,3,5.0,7.4,0.34,0.0,163,27,0.67,0.39,0,0,64,23
+Hall Water Purifier,Water Purifier,Mid,High,Tier 1,3,2.9,6.9,0.29,0.1,120,41,0.63,0.75,0,0,53,65
+Kitchen AC,AC,Mid,Medium,Tier 2,4,3.9,6.1,0.28,5.0,433,24,0.54,0.65,0,0,56,107
+Hall Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,3.1,24.0,0.31,1.2,120,34,0.64,0.7,1,0,129,132
+Living Room RO Pump,RO Pump,Premium,Medium,Tier 1,5,2.1,2.4,0.06,0.5,128,35,0.64,0.91,0,0,68,131
+Living Room AC,AC,Budget,Medium,Tier 1,2,4.4,6.0,0.36,1.2,151,27,0.49,0.5,1,0,131,-24
+Utility Refrigerator,Refrigerator,Mid,High,Tier 3,4,0.8,24.0,0.21,4.9,434,36,0.66,0.46,0,1,199,116
+Guest Refrigerator,Refrigerator,Budget,Medium,Tier 3,1,1.9,24.0,0.67,7.1,494,29,0.76,0.66,0,0,290,-60
+Main Water Purifier,Water Purifier,Budget,High,Tier 2,1,6.3,6.5,0.35,0.0,451,36,0.59,0.58,1,0,29,18
+Kitchen Geyser,Geyser,Mid,Medium,Tier 2,3,1.1,1.2,0.3,0.9,435,21,0.52,0.28,0,0,73,95
+Hall Water Purifier,Water Purifier,Budget,Medium,Tier 3,1,3.7,5.9,0.73,0.0,420,34,0.6,0.5,0,0,42,49
+Main AC,AC,Mid,High,Tier 3,5,2.7,8.3,0.52,7.4,542,30,0.72,0.43,0,0,108,11
+Office Refrigerator,Refrigerator,Mid,Medium,Tier 2,5,2.5,24.0,0.45,3.8,246,39,0.47,0.66,0,0,217,73
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 3,2,6.7,12.8,0.3,1.3,201,32,0.69,0.55,0,0,180,-7
+Kitchen Microwave,Microwave,Mid,Low,Tier 3,4,7.6,0.6,0.86,4.7,339,39,0.54,0.29,0,0,313,-60
+Main Microwave,Microwave,Mid,High,Tier 3,4,1.5,0.8,0.62,2.3,323,35,0.65,0.53,1,1,172,240
+Guest Microwave,Microwave,Budget,High,Tier 2,3,3.3,0.4,0.47,0.8,250,31,0.55,0.53,1,0,114,174
+Hall Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,3,0.6,13.1,0.44,3.2,134,37,0.55,0.59,0,1,203,223
+Office AC,AC,Budget,Medium,Tier 1,2,6.5,6.2,0.36,0.5,179,37,0.8,0.62,1,0,96,-27
+Kitchen Washing Machine,Washing Machine,Mid,High,Tier 2,3,3.6,2.1,0.1,0.0,388,35,0.45,0.73,0,0,66,131
+Main Geyser,Geyser,Premium,Medium,Tier 2,3,1.0,2.0,0.68,1.0,509,18,0.68,0.75,2,1,151,62
+Main Washing Machine,Washing Machine,Budget,High,Tier 2,2,2.0,3.1,0.39,3.5,130,26,0.83,0.5,1,0,92,94
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Low,Tier 2,5,1.4,7.6,0.67,2.2,178,40,0.7,0.69,1,0,313,104
+Living Room Water Purifier,Water Purifier,Mid,Medium,Tier 2,4,1.9,4.8,0.39,2.6,233,24,0.46,0.82,0,1,74,67
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,3,0.7,10.5,0.49,3.4,512,37,0.47,0.61,0,1,299,117
+Living Room Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,2,8.9,10.0,0.35,1.1,202,36,0.53,0.62,1,0,250,-60
+Living Room Water Purifier,Water Purifier,Mid,Medium,Tier 1,5,1.6,4.3,0.56,1.4,155,28,0.64,0.65,0,0,56,88
+Utility RO Pump,RO Pump,Mid,High,Tier 3,3,3.7,3.7,0.81,2.4,506,20,0.65,0.53,1,0,79,-26
+Hall Geyser,Geyser,Premium,Medium,Tier 3,5,5.0,1.6,0.69,3.1,535,29,0.47,0.65,0,0,142,-8
+Living Room Ceiling Fan,Ceiling Fan,Budget,High,Tier 3,3,7.6,14.6,0.67,5.9,418,44,0.52,0.71,0,0,203,-22
+Kitchen Washing Machine,Washing Machine,Premium,Low,Tier 3,4,3.8,2.1,0.61,9.3,322,27,0.52,0.56,1,0,233,-39
+Kitchen Water Purifier,Water Purifier,Budget,High,Tier 3,1,3.0,6.9,0.86,6.9,452,27,0.6,0.59,0,0,47,29
+Utility Geyser,Geyser,Mid,High,Tier 1,3,3.9,2.1,0.39,2.4,199,26,0.86,0.58,0,0,116,29
+Office AC,AC,Budget,Medium,Tier 2,2,1.5,6.1,0.23,4.6,293,39,0.51,0.32,0,1,47,80
+Kitchen Washing Machine,Washing Machine,Budget,High,Tier 1,3,1.7,1.7,0.18,0.5,174,31,0.5,0.53,0,0,102,129
+Guest RO Pump,RO Pump,Budget,High,Tier 2,3,3.0,2.2,0.53,4.3,422,28,0.48,0.43,0,0,66,14
+Office Microwave,Microwave,Budget,High,Tier 3,2,0.4,0.3,0.39,3.5,450,40,0.7,0.52,0,1,254,155
+Bedroom Refrigerator,Refrigerator,Budget,Medium,Tier 1,2,2.2,24.0,0.31,0.9,313,35,0.62,0.56,0,0,183,56
+Kitchen Washing Machine,Washing Machine,Budget,Medium,Tier 2,1,2.6,0.5,0.58,7.7,467,26,0.51,0.38,1,0,168,-23
+Bedroom Refrigerator,Refrigerator,Mid,High,Tier 1,3,11.8,24.0,0.35,0.4,261,25,0.58,0.78,1,0,65,64
+Guest AC,AC,Budget,Medium,Tier 1,3,8.2,5.9,0.14,0.7,174,39,0.53,0.68,1,0,91,-15
+Utility RO Pump,RO Pump,Mid,High,Tier 1,4,5.0,3.1,0.19,1.4,314,32,0.66,0.79,0,0,53,64
+Hall Water Purifier,Water Purifier,Premium,Medium,Tier 1,5,6.6,4.6,0.35,0.6,262,23,0.94,0.78,1,0,136,-56
+Office Washing Machine,Washing Machine,Mid,High,Tier 3,3,1.6,2.1,0.96,3.0,600,21,0.69,0.5,0,0,84,94
+Office Geyser,Geyser,Budget,Low,Tier 2,2,4.0,2.1,0.43,3.5,354,25,0.61,0.58,1,0,164,-35
+Living Room AC,AC,Budget,Low,Tier 3,2,6.0,4.6,0.76,7.1,504,25,0.54,0.38,2,0,133,-60
+Kitchen Refrigerator,Refrigerator,Premium,High,Tier 2,5,1.7,24.0,0.51,4.1,352,20,0.46,0.72,0,0,72,240
+Living Room Air Purifier,Air Purifier,Budget,High,Tier 1,3,1.0,7.8,0.22,1.7,211,25,0.71,0.53,0,0,56,99
+Guest Microwave,Microwave,Budget,High,Tier 1,3,4.6,0.8,0.41,2.2,197,26,0.7,0.37,0,0,197,61
+Utility Inverter,Inverter,Premium,High,Tier 3,3,1.1,7.3,0.3,2.7,455,29,0.56,0.67,0,1,118,166
+Bedroom Microwave,Microwave,Premium,Medium,Tier 1,4,5.3,0.2,0.4,0.0,267,42,0.77,0.7,0,0,66,234
+Guest Water Purifier,Water Purifier,Budget,Medium,Tier 3,3,7.5,5.6,0.69,6.6,559,30,0.62,0.42,1,0,63,-12
+Main Ceiling Fan,Ceiling Fan,Mid,Low,Tier 1,3,1.7,6.7,0.23,0.7,248,31,0.71,0.64,0,0,385,25
+Office RO Pump,RO Pump,Mid,Medium,Tier 2,4,1.8,1.8,0.29,1.7,269,35,0.66,0.7,0,0,114,40
+Guest Air Purifier,Air Purifier,Mid,Low,Tier 3,4,7.4,4.2,0.51,3.1,381,31,0.6,0.4,2,0,155,-60
+Guest Inverter,Inverter,Budget,High,Tier 1,4,3.8,7.9,0.21,0.8,101,34,0.51,0.51,0,0,80,113
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,1,6.7,5.8,0.27,2.5,370,34,0.6,0.46,1,0,409,-60
+Hall Ceiling Fan,Ceiling Fan,Mid,Low,Tier 3,5,3.1,7.0,0.53,5.2,355,33,0.72,0.4,0,0,288,89
+Guest AC,AC,Budget,Low,Tier 1,2,3.2,4.7,0.23,0.5,307,45,0.56,0.48,0,0,192,-60
+Kitchen Air Purifier,Air Purifier,Mid,Low,Tier 2,4,3.8,4.5,0.19,0.1,350,37,0.67,0.53,1,0,112,31
+Guest Water Purifier,Water Purifier,Budget,Low,Tier 2,2,10.3,4.8,0.27,2.8,353,26,0.49,0.57,3,0,35,16
+Guest Geyser,Geyser,Premium,Medium,Tier 1,4,6.4,2.3,0.43,0.0,209,34,0.71,0.79,2,0,162,-19
+Living Room Microwave,Microwave,Mid,Medium,Tier 3,5,2.1,1.5,0.5,1.8,325,27,0.66,0.37,0,0,201,201
+Bedroom Inverter,Inverter,Mid,Medium,Tier 3,5,4.2,7.7,0.55,6.7,304,35,0.48,0.66,1,0,136,48
+Kitchen Inverter,Inverter,Mid,High,Tier 1,5,2.9,8.3,0.25,1.0,376,24,0.59,0.71,0,0,63,182
+Living Room Refrigerator,Refrigerator,Budget,Medium,Tier 3,4,2.5,24.0,0.86,5.4,434,25,0.73,0.34,0,0,289,-60
+Office Air Purifier,Air Purifier,Mid,Medium,Tier 1,4,5.2,6.6,0.21,1.1,321,34,0.47,0.75,1,0,75,51
+Office Air Purifier,Air Purifier,Budget,Medium,Tier 1,2,4.5,5.7,0.2,1.3,345,38,0.49,0.59,0,0,134,-21
+Hall Washing Machine,Washing Machine,Premium,Low,Tier 2,5,1.7,1.3,0.53,0.4,275,35,0.61,0.68,0,0,152,116
+Bedroom AC,AC,Mid,Medium,Tier 3,2,3.8,5.6,0.63,4.3,471,37,0.88,0.54,1,0,73,-9
+Main AC,AC,Premium,High,Tier 1,5,2.4,8.0,0.37,1.7,224,34,0.54,0.75,0,0,108,56
+Guest Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 1,4,5.0,9.6,0.36,0.8,116,33,0.68,0.82,0,0,228,107
+Office Water Purifier,Water Purifier,Premium,Medium,Tier 2,5,2.4,4.6,0.59,1.2,300,29,0.65,0.72,0,0,75,59
+Utility Inverter,Inverter,Budget,Medium,Tier 3,2,3.3,6.2,0.36,0.0,491,37,0.55,0.41,0,0,92,80
+Kitchen Water Purifier,Water Purifier,Premium,High,Tier 1,4,2.6,6.4,0.29,0.3,175,38,0.64,0.51,1,0,49,78
+Office Inverter,Inverter,Mid,Medium,Tier 1,2,0.8,4.8,0.35,0.0,191,32,0.57,0.66,0,1,174,115
+Living Room Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,10.0,0.9,0.35,3.2,301,31,0.58,0.46,2,0,84,-5
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,3,3.7,12.3,0.18,1.3,410,42,0.42,0.69,0,0,146,199
+Living Room AC,AC,Budget,Medium,Tier 1,2,10.2,5.5,0.23,1.0,55,32,0.62,0.61,0,0,89,-19
+Utility Geyser,Geyser,Budget,Medium,Tier 1,2,3.9,1.7,0.37,1.8,265,32,0.73,0.51,2,0,131,3
+Bedroom Ceiling Fan,Ceiling Fan,Budget,Low,Tier 2,2,5.8,7.1,0.46,1.3,292,35,0.63,0.62,1,0,420,-60
+Hall RO Pump,RO Pump,Budget,Low,Tier 2,2,2.2,2.4,0.38,3.5,250,31,0.75,0.52,0,0,109,34
+Living Room Ceiling Fan,Ceiling Fan,Mid,High,Tier 3,4,2.3,13.5,0.42,4.1,387,27,0.69,0.52,1,0,137,217
+Kitchen AC,AC,Premium,Medium,Tier 2,3,3.6,6.6,0.39,2.3,393,34,0.61,0.68,4,0,190,-60
+Living Room Washing Machine,Washing Machine,Mid,Medium,Tier 2,4,10.1,2.2,0.3,0.0,400,32,0.54,0.75,1,0,122,-37
+Kitchen AC,AC,Mid,Medium,Tier 3,3,1.8,6.1,0.69,6.4,442,43,0.56,0.41,1,0,96,-18
+Main AC,AC,Budget,Low,Tier 2,2,0.6,4.9,0.18,3.1,440,37,0.44,0.46,0,1,114,74
+Office Microwave,Microwave,Mid,High,Tier 2,4,7.3,1.3,0.61,3.4,460,28,0.59,0.4,1,0,160,18
+Main Air Purifier,Air Purifier,Budget,Low,Tier 3,2,6.1,4.4,0.52,2.6,518,36,0.64,0.54,0,0,115,-33
+Hall Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,3,2.7,13.8,0.31,1.2,171,34,0.83,0.53,1,0,226,76
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,2,12.0,8.6,0.46,2.2,374,40,0.68,0.44,1,0,263,-60
+Office Air Purifier,Air Purifier,Mid,Medium,Tier 3,3,12.0,5.8,0.41,5.3,480,29,0.52,0.44,2,0,120,-60
+Main Ceiling Fan,Ceiling Fan,Mid,Low,Tier 1,4,0.7,6.8,0.36,1.2,147,33,0.45,0.61,0,1,387,44
+Main AC,AC,Mid,High,Tier 2,3,2.2,8.5,0.47,5.0,147,31,0.6,0.4,0,0,82,42
+Bedroom Refrigerator,Refrigerator,Premium,Low,Tier 1,5,3.6,17.7,0.23,2.0,50,32,0.72,0.48,0,0,268,8
+Bedroom Microwave,Microwave,Budget,Low,Tier 1,2,4.9,0.2,0.21,1.9,226,27,0.59,0.6,0,0,393,-60
+Office Ceiling Fan,Ceiling Fan,Premium,High,Tier 2,5,4.4,13.8,0.64,2.1,353,35,0.69,0.45,0,0,114,171
+Guest AC,AC,Mid,Medium,Tier 1,3,3.7,5.3,0.5,1.4,114,35,0.6,0.7,0,0,182,-56
+Utility Water Purifier,Water Purifier,Mid,Medium,Tier 3,3,1.5,4.3,0.44,3.8,546,40,0.71,0.69,0,0,64,37
+Kitchen Microwave,Microwave,Mid,Low,Tier 3,3,5.3,0.3,0.8,6.3,438,32,0.43,0.48,0,0,260,14
+Main AC,AC,Mid,High,Tier 3,2,5.5,7.6,0.41,4.2,582,30,0.81,0.66,1,0,48,25
+Kitchen Washing Machine,Washing Machine,Premium,Medium,Tier 1,4,6.9,0.9,0.32,0.6,253,37,0.49,0.75,1,0,89,64
+Living Room Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,3,1.4,7.4,0.58,1.2,124,27,0.72,0.74,1,1,381,36
+Office Microwave,Microwave,Mid,Medium,Tier 1,4,3.2,1.0,0.29,2.0,261,39,0.59,0.55,3,0,399,-60
+Kitchen Refrigerator,Refrigerator,Mid,Low,Tier 1,3,2.6,17.4,0.26,1.8,280,38,0.61,0.32,0,0,197,44
+Bedroom Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 3,3,1.3,9.7,0.3,3.6,354,40,0.59,0.49,1,0,259,119
+Guest Washing Machine,Washing Machine,Premium,Low,Tier 2,5,3.1,1.2,0.61,4.9,161,34,0.65,0.9,0,0,188,86
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,1,1.6,7.0,0.21,0.3,229,29,0.67,0.61,0,0,383,12
+Bedroom Refrigerator,Refrigerator,Mid,Medium,Tier 3,3,1.1,24.0,0.7,3.3,300,33,0.75,0.44,1,0,325,-60
+Office Geyser,Geyser,Budget,High,Tier 1,3,6.1,0.2,0.27,1.7,321,34,0.79,0.59,1,0,142,-53
+Utility Washing Machine,Washing Machine,Budget,Low,Tier 1,2,2.7,0.7,0.23,0.0,183,29,0.66,0.67,0,0,163,66
+Guest Refrigerator,Refrigerator,Mid,Low,Tier 1,3,2.1,16.8,0.14,1.0,375,40,0.83,0.59,0,0,280,5
+Office Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,2,8.1,12.3,0.17,2.1,86,35,0.63,0.82,1,0,210,-36
+Hall Refrigerator,Refrigerator,Budget,High,Tier 3,2,5.6,24.0,0.35,7.8,436,27,0.75,0.39,1,0,143,6
+Living Room AC,AC,Budget,Medium,Tier 1,1,0.5,5.9,0.56,0.2,349,43,0.67,0.67,0,1,67,77
+Kitchen Washing Machine,Washing Machine,Mid,Low,Tier 3,4,4.9,0.9,0.65,2.6,313,33,0.55,0.59,0,0,132,70
+Main Air Purifier,Air Purifier,Mid,Medium,Tier 3,3,4.9,6.0,0.54,8.1,401,25,0.64,0.42,0,0,122,-32
+Office Ceiling Fan,Ceiling Fan,Premium,Low,Tier 3,4,3.0,7.4,0.52,3.9,372,27,0.68,0.6,1,0,406,-36
+Guest Inverter,Inverter,Budget,Low,Tier 1,2,2.9,4.1,0.19,1.9,158,41,0.62,0.67,0,0,180,63
+Guest Refrigerator,Refrigerator,Mid,Medium,Tier 1,4,0.9,23.7,0.05,0.6,242,43,0.67,0.62,0,1,208,144
+Office Washing Machine,Washing Machine,Mid,Medium,Tier 3,3,12.0,1.7,0.59,3.2,265,38,0.72,0.54,1,0,193,-60
+Utility AC,AC,Mid,Medium,Tier 1,4,3.1,6.0,0.4,2.0,210,40,0.62,0.4,1,0,48,50
+Utility Geyser,Geyser,Budget,Medium,Tier 2,2,4.7,0.5,0.24,5.6,377,39,0.27,0.58,1,0,110,8
+Office Inverter,Inverter,Budget,Medium,Tier 3,1,3.2,6.3,0.34,7.1,394,35,0.82,0.48,0,0,250,-60
+Utility Air Purifier,Air Purifier,Mid,Medium,Tier 1,3,2.1,5.7,0.32,0.6,130,34,0.58,0.59,0,0,98,72
+Guest Geyser,Geyser,Mid,High,Tier 3,4,6.5,2.7,0.53,4.4,544,35,0.52,0.54,2,0,62,36
+Bedroom Washing Machine,Washing Machine,Mid,High,Tier 3,4,4.1,2.7,0.64,2.7,508,36,0.49,0.45,1,0,109,19
+Living Room RO Pump,RO Pump,Mid,Medium,Tier 2,4,3.1,3.2,0.41,1.3,205,28,0.58,0.48,1,0,127,-13
+Living Room Water Purifier,Water Purifier,Mid,Medium,Tier 2,5,4.7,4.4,0.27,1.3,178,36,0.55,0.52,0,0,16,87
+Bedroom AC,AC,Mid,Medium,Tier 3,4,3.5,5.8,0.39,3.7,306,41,0.53,0.44,0,0,108,-2
+Kitchen Washing Machine,Washing Machine,Budget,Low,Tier 2,2,10.6,0.5,0.51,2.7,380,31,0.54,0.76,2,0,156,-59
+Living Room AC,AC,Mid,High,Tier 2,4,6.3,7.4,0.75,0.0,350,30,0.68,0.66,0,0,37,46
+Main Refrigerator,Refrigerator,Premium,Low,Tier 3,5,5.2,17.6,0.68,4.5,515,35,0.86,0.53,1,0,246,-60
+Office AC,AC,Budget,Medium,Tier 2,2,1.0,6.9,0.57,3.6,284,28,0.72,0.74,0,1,98,89
+Main Water Purifier,Water Purifier,Mid,Medium,Tier 1,4,5.4,4.3,0.28,1.1,137,24,0.75,0.55,0,0,76,5
+Main Microwave,Microwave,Budget,Low,Tier 1,3,5.3,0.2,0.21,1.5,303,39,0.57,0.55,0,0,260,25
+Kitchen Washing Machine,Washing Machine,Mid,Low,Tier 1,3,1.6,1.2,0.07,1.6,170,29,0.63,0.71,0,0,120,164
+Main Water Purifier,Water Purifier,Budget,Medium,Tier 2,3,0.9,5.4,0.45,1.8,341,32,0.67,0.26,0,1,42,96
+Utility Inverter,Inverter,Mid,High,Tier 2,4,6.1,6.7,0.42,2.3,150,28,0.54,0.52,1,0,90,25
+Kitchen Air Purifier,Air Purifier,Budget,Medium,Tier 2,2,6.7,5.0,0.64,7.4,257,40,0.57,0.43,1,0,114,-47
+Kitchen Geyser,Geyser,Mid,Medium,Tier 1,5,2.3,1.8,0.45,0.5,311,37,0.72,0.62,0,0,137,86
+Main Refrigerator,Refrigerator,Premium,Low,Tier 3,3,2.2,15.6,0.71,5.8,334,31,0.75,0.69,0,0,235,26
+Hall Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,1,4.1,9.7,0.43,2.0,518,25,0.63,0.44,0,0,158,87
+Main Refrigerator,Refrigerator,Premium,Low,Tier 1,4,2.7,16.9,0.29,1.6,50,30,0.48,0.74,1,0,212,85
+Hall Washing Machine,Washing Machine,Premium,Medium,Tier 2,5,0.9,2.0,0.21,1.4,258,35,0.58,0.83,0,1,173,94
+Living Room RO Pump,RO Pump,Premium,High,Tier 2,4,1.6,3.2,0.54,2.6,301,33,0.45,0.74,1,0,83,73
+Living Room Geyser,Geyser,Budget,Medium,Tier 2,3,4.6,1.3,0.66,0.4,512,33,0.63,0.5,0,0,109,35
+Office Air Purifier,Air Purifier,Mid,Medium,Tier 1,3,1.7,6.5,0.58,0.0,115,33,0.65,0.62,0,1,16,147
+Bedroom Geyser,Geyser,Budget,Low,Tier 3,2,6.9,1.2,0.23,4.4,501,37,0.59,0.67,1,0,126,-46
+Living Room Microwave,Microwave,Budget,Low,Tier 3,2,5.2,0.2,0.4,4.4,547,32,0.65,0.47,0,0,248,8
+Bedroom Refrigerator,Refrigerator,Premium,Medium,Tier 2,3,4.7,24.0,0.44,2.2,241,35,0.67,0.64,0,0,138,52
+Kitchen Refrigerator,Refrigerator,Mid,High,Tier 3,4,4.0,24.0,0.45,5.4,375,26,0.65,0.27,0,0,125,58
+Utility Washing Machine,Washing Machine,Mid,Low,Tier 3,3,2.1,2.3,0.54,6.7,437,45,0.48,0.33,0,0,221,-49
+Hall AC,AC,Budget,Medium,Tier 1,4,5.7,6.5,0.28,0.2,87,30,0.59,0.49,2,0,101,24
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,2.0,10.7,0.2,2.2,270,33,0.67,0.54,0,0,306,106
+Utility Refrigerator,Refrigerator,Mid,Low,Tier 2,2,7.1,16.4,0.26,0.5,460,35,0.81,0.48,0,0,127,6
+Hall Geyser,Geyser,Mid,Low,Tier 3,2,9.6,0.7,0.69,0.9,483,30,0.59,0.54,0,0,145,-60
+Kitchen Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 1,3,4.1,9.9,0.47,1.1,206,32,0.69,0.68,0,0,92,240
+Office Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,4,8.8,9.9,0.44,0.9,332,32,0.73,0.39,1,0,202,-33
+Utility Water Purifier,Water Purifier,Budget,Medium,Tier 3,3,1.6,4.4,0.74,4.5,490,27,0.6,0.52,1,1,52,62
+Office Water Purifier,Water Purifier,Mid,High,Tier 1,3,5.2,7.3,0.22,1.2,290,35,0.76,0.76,2,0,81,-6
+Kitchen Inverter,Inverter,Premium,High,Tier 3,4,3.7,8.3,0.3,1.2,353,22,0.76,0.52,2,0,130,30
+Utility Microwave,Microwave,Budget,High,Tier 1,3,6.2,0.6,0.17,1.3,358,43,0.79,0.58,0,0,231,-26
+Guest Ceiling Fan,Ceiling Fan,Budget,High,Tier 3,2,0.6,13.4,0.6,6.6,578,37,0.68,0.22,0,1,152,216
+Office RO Pump,RO Pump,Budget,High,Tier 3,3,6.0,3.4,0.43,5.6,501,36,0.9,0.27,1,0,49,22
+Hall Ceiling Fan,Ceiling Fan,Premium,High,Tier 1,5,2.2,13.4,0.29,0.2,144,22,0.55,0.68,1,0,118,240
+Guest Refrigerator,Refrigerator,Budget,High,Tier 3,2,3.8,24.0,0.67,4.4,298,27,0.87,0.59,1,0,156,-7
+Kitchen Geyser,Geyser,Mid,High,Tier 1,4,12.0,1.9,0.22,1.0,191,40,0.71,0.51,1,0,150,-60
+Office AC,AC,Premium,High,Tier 2,4,5.4,7.8,0.43,2.3,327,45,0.78,0.6,0,0,87,-23
+Living Room Microwave,Microwave,Budget,High,Tier 2,2,4.9,1.2,0.39,0.5,125,39,0.58,0.5,1,0,155,74
+Living Room Inverter,Inverter,Mid,Medium,Tier 3,5,4.6,5.6,0.61,2.9,479,38,0.72,0.5,0,0,145,10
+Utility Water Purifier,Water Purifier,Mid,Medium,Tier 1,4,7.6,3.5,0.18,0.8,336,35,0.79,0.51,2,0,76,-26
+Living Room Water Purifier,Water Purifier,Mid,Medium,Tier 1,4,6.4,4.4,0.39,1.1,272,27,0.49,0.84,1,0,125,-24
+Hall AC,AC,Budget,High,Tier 2,2,4.7,7.8,0.37,1.6,246,38,0.6,0.47,0,0,106,-34
+Bedroom Inverter,Inverter,Budget,Medium,Tier 2,2,4.3,6.0,0.55,0.0,233,25,0.36,0.51,1,0,166,-40
+Main AC,AC,Budget,High,Tier 2,3,4.1,8.8,0.57,0.0,353,25,0.6,0.45,1,0,79,9
+Guest AC,AC,Mid,High,Tier 1,4,3.5,8.1,0.13,0.6,206,24,0.52,0.65,1,0,84,60
+Utility Refrigerator,Refrigerator,Mid,High,Tier 1,3,1.3,24.0,0.56,2.3,260,38,0.59,0.75,0,1,166,117
+Kitchen AC,AC,Budget,Low,Tier 3,2,5.3,4.2,0.73,5.2,492,32,0.95,0.65,2,0,111,-33
+Utility Water Purifier,Water Purifier,Budget,High,Tier 1,2,2.4,7.2,0.08,1.1,318,33,0.83,0.46,1,0,42,49
+Office Water Purifier,Water Purifier,Premium,High,Tier 1,5,3.2,6.1,0.23,0.3,118,32,0.45,0.88,0,0,76,60
+Hall Washing Machine,Washing Machine,Budget,High,Tier 3,2,6.6,2.3,0.63,3.6,447,25,0.69,0.52,1,0,106,-19
+Living Room AC,AC,Budget,High,Tier 1,3,3.6,7.1,0.4,0.0,187,28,0.72,0.67,1,0,100,10
+Kitchen AC,AC,Mid,Medium,Tier 2,3,3.4,6.9,0.46,1.2,309,28,0.58,0.54,1,0,155,-39
+Main Washing Machine,Washing Machine,Budget,Medium,Tier 1,2,4.1,2.0,0.25,1.2,298,24,0.64,0.53,0,0,164,-5
+Guest AC,AC,Budget,Low,Tier 3,1,2.9,3.8,0.4,4.8,537,29,0.65,0.56,0,0,142,-11
+Hall Microwave,Microwave,Mid,High,Tier 2,4,12.0,0.7,0.42,1.5,474,26,0.46,0.66,0,0,350,-60
+Kitchen Refrigerator,Refrigerator,Budget,Medium,Tier 3,2,11.2,24.0,0.52,4.2,471,35,0.5,0.64,4,0,204,-60
+Main Washing Machine,Washing Machine,Mid,High,Tier 1,4,11.0,2.2,0.21,1.0,210,36,0.64,0.62,0,0,70,25
+Main Washing Machine,Washing Machine,Mid,High,Tier 2,3,4.6,2.0,0.41,1.6,292,24,0.63,0.54,0,0,96,70
+Utility Washing Machine,Washing Machine,Mid,Medium,Tier 3,4,2.3,1.4,0.89,5.3,212,30,0.53,0.2,1,0,209,0
+Living Room AC,AC,Budget,Low,Tier 1,3,6.8,4.4,0.25,1.1,341,43,0.52,0.36,0,0,76,-3
+Living Room AC,AC,Mid,Low,Tier 1,3,2.9,4.0,0.18,0.7,191,26,0.61,0.55,0,0,98,67
+Main Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,3,7.2,12.7,0.26,0.0,266,35,0.73,0.42,0,0,236,-60
+Living Room AC,AC,Mid,Medium,Tier 3,2,2.2,5.2,0.67,3.5,501,33,0.61,0.6,0,0,94,8
+Bedroom Water Purifier,Water Purifier,Budget,Low,Tier 2,1,4.9,3.5,0.4,1.6,183,39,0.81,0.34,0,0,93,-27
+Main Water Purifier,Water Purifier,Mid,High,Tier 2,4,7.8,6.4,0.89,1.5,218,34,0.54,0.49,3,0,77,-16
+Kitchen Washing Machine,Washing Machine,Budget,Medium,Tier 2,3,3.1,1.6,0.14,0.1,490,29,0.64,0.44,0,0,109,62
+Kitchen Water Purifier,Water Purifier,Budget,High,Tier 2,2,3.0,6.6,0.56,4.5,352,32,0.58,0.64,2,0,31,52
+Kitchen Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,1.0,10.4,0.35,4.4,256,32,0.69,0.48,1,0,132,240
+Guest Ceiling Fan,Ceiling Fan,Budget,Low,Tier 2,2,2.2,7.4,0.56,2.2,306,31,0.53,0.55,0,0,345,25
+Kitchen Refrigerator,Refrigerator,Budget,Low,Tier 2,2,4.6,17.1,0.41,2.8,439,24,0.85,0.52,0,0,259,-60
+Hall Washing Machine,Washing Machine,Mid,Medium,Tier 1,4,5.1,1.7,0.41,1.3,304,39,0.42,0.71,0,0,110,73
+Bedroom Refrigerator,Refrigerator,Mid,Medium,Tier 3,5,5.6,23.7,0.48,4.2,244,38,0.83,0.6,2,0,122,9
+Living Room Water Purifier,Water Purifier,Budget,High,Tier 3,2,0.7,5.9,0.96,5.0,600,26,0.63,0.45,0,1,53,43
+Bedroom Microwave,Microwave,Premium,Medium,Tier 1,5,2.9,0.2,0.4,1.4,307,30,0.69,0.55,1,0,315,71
+Utility Refrigerator,Refrigerator,Mid,Medium,Tier 2,4,1.2,24.0,0.49,2.7,303,31,0.78,0.52,0,0,142,163
+Kitchen Washing Machine,Washing Machine,Premium,Medium,Tier 1,4,4.4,1.3,0.41,1.6,113,25,0.72,0.75,1,0,112,72
+Living Room RO Pump,RO Pump,Mid,Medium,Tier 3,3,0.9,2.6,0.65,3.1,546,21,0.53,0.53,0,1,60,81
+Kitchen AC,AC,Mid,High,Tier 3,5,1.5,7.2,0.67,4.4,477,28,0.69,0.41,0,1,68,81
+Guest Water Purifier,Water Purifier,Mid,Low,Tier 3,3,6.3,2.5,0.54,9.9,245,30,0.84,0.64,1,0,106,-48
+Kitchen Air Purifier,Air Purifier,Mid,High,Tier 1,4,2.5,8.3,0.12,1.8,199,23,0.51,0.6,0,0,112,33
+Office AC,AC,Premium,Medium,Tier 1,3,8.8,5.7,0.2,1.1,501,33,0.87,0.64,2,0,109,-45
+Living Room AC,AC,Budget,Low,Tier 1,3,5.7,3.7,0.61,0.2,221,39,0.67,0.5,0,0,126,-60
+Guest AC,AC,Budget,Low,Tier 1,1,3.1,3.5,0.21,1.0,153,37,0.57,0.78,1,0,163,-24
+Bedroom RO Pump,RO Pump,Budget,Low,Tier 1,4,6.9,2.0,0.2,1.7,129,31,0.51,0.63,0,0,146,-47
+Living Room AC,AC,Premium,High,Tier 1,5,3.3,8.6,0.24,1.5,379,21,0.59,0.88,0,0,63,110
+Guest Refrigerator,Refrigerator,Budget,Medium,Tier 3,1,6.0,23.8,0.36,0.9,522,36,0.39,0.33,1,0,330,-60
+Utility AC,AC,Mid,Medium,Tier 1,4,2.2,5.9,0.27,0.0,347,33,0.57,0.52,0,0,102,65
+Main AC,AC,Mid,Medium,Tier 1,4,7.2,6.6,0.48,0.0,242,35,0.59,0.52,1,0,110,-58
+Utility Microwave,Microwave,Premium,Medium,Tier 3,4,0.9,0.2,0.41,5.3,570,44,0.49,0.67,0,1,274,137
+Office Refrigerator,Refrigerator,Budget,High,Tier 2,2,1.5,24.0,0.36,0.2,227,27,0.71,0.48,0,0,160,103
+Main Geyser,Geyser,Mid,High,Tier 3,4,1.7,3.4,0.97,2.5,440,15,0.59,0.44,1,0,142,22
+Kitchen Geyser,Geyser,Premium,Medium,Tier 2,5,2.3,0.2,0.42,2.2,352,26,0.54,0.66,0,0,104,123
+Main Ceiling Fan,Ceiling Fan,Budget,High,Tier 3,2,4.7,12.9,0.73,5.4,586,35,0.58,0.35,0,0,218,-14
+Utility AC,AC,Mid,High,Tier 2,5,3.7,7.4,0.33,2.0,355,32,0.66,0.53,0,0,81,47
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,2,6.1,9.8,0.42,3.6,251,25,0.63,0.63,0,0,305,-60
+Living Room Geyser,Geyser,Mid,High,Tier 2,2,7.9,1.7,0.27,5.5,327,23,0.54,0.37,3,0,90,8
+Main Refrigerator,Refrigerator,Mid,Low,Tier 2,4,0.8,17.3,0.34,2.5,136,30,0.64,0.59,0,1,214,142
+Office Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,1,8.5,12.9,0.16,0.0,50,25,0.61,0.72,1,0,215,-42
+Main Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,2,3.2,12.5,0.32,1.0,411,35,0.48,0.48,0,0,195,127
+Main Refrigerator,Refrigerator,Budget,Low,Tier 1,2,10.9,16.7,0.25,0.2,186,30,0.59,0.49,0,0,178,-15
+Main RO Pump,RO Pump,Budget,High,Tier 3,2,2.1,3.6,0.73,2.9,389,28,0.69,0.56,0,0,102,-8
+Hall Water Purifier,Water Purifier,Mid,High,Tier 1,3,0.6,5.8,0.19,0.7,295,27,0.69,0.48,0,1,71,50
+Hall Geyser,Geyser,Budget,Low,Tier 1,3,5.7,0.2,0.42,1.2,346,34,0.59,0.55,0,0,156,-14
+Utility Inverter,Inverter,Budget,Medium,Tier 1,2,5.5,7.2,0.29,0.0,268,32,0.7,0.43,0,0,131,11
+Main Washing Machine,Washing Machine,Mid,High,Tier 3,4,1.5,2.0,0.39,1.9,600,33,0.5,0.28,1,1,118,63
+Kitchen Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,4,1.7,12.9,0.46,1.4,265,33,0.51,0.58,0,0,211,213
+Bedroom Washing Machine,Washing Machine,Mid,Low,Tier 2,4,6.4,1.0,0.32,1.7,353,32,0.59,0.4,0,0,88,39
+Hall Ceiling Fan,Ceiling Fan,Premium,Medium,Tier 3,4,4.8,10.3,0.45,2.7,449,26,0.8,0.65,2,0,261,8
+Utility Geyser,Geyser,Budget,Medium,Tier 1,3,3.0,2.6,0.36,0.8,104,28,0.64,0.68,1,0,154,16
+Living Room Refrigerator,Refrigerator,Mid,Low,Tier 3,3,5.2,17.1,0.97,7.0,535,30,0.59,0.72,0,0,64,90
+Bedroom Washing Machine,Washing Machine,Budget,Medium,Tier 1,2,4.5,0.9,0.46,1.5,50,44,0.81,0.56,1,0,149,-2
+Guest Washing Machine,Washing Machine,Mid,Low,Tier 1,4,1.8,0.4,0.25,1.5,167,24,0.59,0.72,0,1,214,57
+Bedroom AC,AC,Premium,Low,Tier 2,5,6.7,4.0,0.4,4.9,323,29,0.89,0.75,0,0,151,-60
+Living Room AC,AC,Mid,Medium,Tier 3,4,5.9,5.8,0.67,5.0,325,33,0.56,0.45,0,0,128,-59
+Utility Washing Machine,Washing Machine,Mid,Medium,Tier 1,2,3.8,0.8,0.32,2.4,179,30,0.5,0.37,2,0,126,32
+Living Room AC,AC,Mid,Medium,Tier 2,3,6.4,6.5,0.23,5.3,522,38,0.6,0.75,1,0,69,4
+Bedroom Refrigerator,Refrigerator,Budget,High,Tier 1,2,11.8,24.0,0.28,0.0,319,30,0.59,0.42,3,0,63,73
+Utility Air Purifier,Air Purifier,Mid,Medium,Tier 2,4,1.6,6.9,0.34,0.0,245,31,0.52,0.72,0,0,120,62
+Living Room Air Purifier,Air Purifier,Mid,Medium,Tier 2,4,3.1,7.1,0.55,0.9,268,37,0.93,0.61,0,0,109,21
+Hall Air Purifier,Air Purifier,Premium,Low,Tier 2,3,3.2,4.1,0.48,4.2,180,43,0.66,0.58,0,0,153,-1
+Main Washing Machine,Washing Machine,Mid,Low,Tier 2,3,6.3,1.5,0.35,2.1,398,40,0.68,0.59,1,0,136,-27
+Main Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,2.3,9.3,0.14,0.7,198,31,0.56,0.81,0,0,292,127
+Hall Geyser,Geyser,Mid,Low,Tier 2,4,6.1,1.4,0.84,3.7,104,32,0.55,0.73,0,0,85,95
+Living Room AC,AC,Budget,Low,Tier 2,1,2.5,3.9,0.41,1.6,331,32,0.74,0.44,0,0,93,22
+Living Room AC,AC,Budget,Low,Tier 2,1,1.5,3.5,0.44,2.7,368,33,0.42,0.41,0,0,133,3
+Bedroom Microwave,Microwave,Budget,Medium,Tier 1,2,3.9,0.4,0.25,1.4,307,27,0.48,0.56,0,0,282,29
+Office Refrigerator,Refrigerator,Mid,Medium,Tier 2,2,2.5,23.7,0.31,1.1,312,38,0.59,0.53,1,0,293,-60
+Utility Water Purifier,Water Purifier,Budget,High,Tier 2,2,4.2,6.3,0.51,0.7,279,33,0.78,0.64,1,0,53,34
+Living Room Inverter,Inverter,Budget,High,Tier 1,1,4.9,8.4,0.39,1.0,399,32,0.58,0.64,0,0,84,32
+Office AC,AC,Budget,Medium,Tier 1,2,0.9,5.5,0.08,1.1,221,24,0.67,0.35,0,1,73,104
+Office AC,AC,Premium,Low,Tier 2,5,2.7,5.2,0.2,3.5,399,32,0.62,0.76,0,0,100,60
+Bedroom Inverter,Inverter,Mid,Medium,Tier 2,5,3.9,5.2,0.41,5.3,261,21,0.78,0.53,0,0,260,-60
+Kitchen Geyser,Geyser,Budget,Low,Tier 1,3,6.4,2.0,0.43,0.2,282,29,0.43,0.55,1,0,198,-57
+Bedroom AC,AC,Budget,Medium,Tier 3,2,5.9,5.4,0.24,3.0,245,29,0.71,0.48,0,0,138,-60
+Bedroom Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,2,1.9,10.0,0.27,5.2,269,34,0.6,0.69,2,0,216,120
+Main Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,2,3.3,9.7,0.6,6.4,275,43,0.73,0.57,2,0,233,37
+Utility Geyser,Geyser,Mid,Medium,Tier 2,4,5.1,1.3,0.41,2.2,253,35,0.52,0.46,1,0,156,3
+Office Microwave,Microwave,Budget,Medium,Tier 2,1,3.1,1.1,0.45,4.2,458,41,0.62,0.49,0,0,197,99
+Guest Refrigerator,Refrigerator,Premium,High,Tier 2,4,2.1,24.0,0.5,0.9,253,36,0.61,0.65,1,0,131,101
+Guest AC,AC,Budget,High,Tier 3,2,3.6,8.5,0.89,3.9,506,39,0.5,0.25,1,0,61,-6
+Hall Geyser,Geyser,Mid,Medium,Tier 2,3,4.8,1.3,0.38,0.0,487,43,0.47,0.54,1,0,110,15
+Hall Refrigerator,Refrigerator,Budget,Medium,Tier 2,3,1.8,24.0,0.55,2.7,317,28,0.55,0.72,0,0,195,93
+Utility Microwave,Microwave,Premium,Low,Tier 2,5,5.5,0.2,0.46,1.9,429,27,0.64,0.49,1,0,217,84
+Hall Ceiling Fan,Ceiling Fan,Premium,High,Tier 2,4,4.1,12.4,0.36,1.9,378,36,0.53,0.7,1,0,191,133
+Utility AC,AC,Mid,Medium,Tier 1,5,5.6,5.3,0.36,1.5,230,32,0.58,0.59,1,0,112,-10
+Utility Geyser,Geyser,Mid,Medium,Tier 2,3,3.6,1.2,0.42,3.9,403,33,0.39,0.58,0,0,121,60
+Guest Refrigerator,Refrigerator,Budget,Medium,Tier 2,1,10.7,24.0,0.44,1.7,522,31,0.58,0.38,4,0,142,-1
+Office Ceiling Fan,Ceiling Fan,Mid,High,Tier 3,3,4.7,11.9,0.64,1.8,344,28,0.74,0.33,0,0,181,57
+Kitchen Refrigerator,Refrigerator,Mid,Medium,Tier 2,4,6.1,24.0,0.48,0.2,214,42,0.7,0.38,1,0,162,-18
+Main Geyser,Geyser,Budget,Medium,Tier 2,2,5.5,2.4,0.3,0.0,208,25,0.61,0.66,2,0,130,-5
+Hall Geyser,Geyser,Mid,Medium,Tier 3,2,3.3,2.2,0.57,7.7,539,36,0.65,0.38,1,0,172,-60
+Hall Washing Machine,Washing Machine,Mid,Medium,Tier 2,5,4.4,1.4,0.43,3.5,444,35,0.52,0.49,1,0,86,74
+Main Microwave,Microwave,Mid,Medium,Tier 1,3,2.4,0.2,0.58,1.3,172,23,0.81,0.85,0,0,392,10
+Living Room Air Purifier,Air Purifier,Mid,Medium,Tier 1,3,10.2,6.3,0.21,0.5,50,27,0.87,0.51,0,0,88,-32
+Kitchen Geyser,Geyser,Mid,Medium,Tier 1,4,5.1,0.2,0.3,0.5,159,28,0.64,0.64,0,0,144,43
+Main Air Purifier,Air Purifier,Mid,Medium,Tier 1,5,2.0,6.7,0.23,1.8,269,35,0.93,0.73,1,0,69,78
+Office Inverter,Inverter,Budget,Low,Tier 2,3,8.7,4.1,0.6,0.0,313,30,0.54,0.62,2,0,261,-60
+Office Washing Machine,Washing Machine,Budget,High,Tier 3,4,3.4,3.4,0.45,3.6,442,31,0.47,0.29,1,0,101,43
+Kitchen Water Purifier,Water Purifier,Budget,Medium,Tier 2,1,6.6,4.0,0.54,4.2,262,23,0.53,0.41,1,0,67,-18
+Living Room AC,AC,Mid,Medium,Tier 1,4,0.9,6.6,0.62,0.6,311,45,0.59,0.64,0,1,84,94
+Office Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 2,3,7.7,9.9,0.39,3.4,358,32,0.9,0.73,0,0,214,-50
+Office Geyser,Geyser,Budget,Medium,Tier 1,2,5.0,1.3,0.22,0.9,273,35,0.59,0.46,1,0,145,-24
+Hall Washing Machine,Washing Machine,Budget,Medium,Tier 3,2,1.9,1.0,0.53,0.0,439,29,0.52,0.39,1,1,148,42
+Living Room AC,AC,Budget,High,Tier 1,4,4.9,8.2,0.31,0.9,267,28,0.51,0.6,0,0,76,40
+Office Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,3,9.5,10.4,0.64,2.5,370,43,0.76,0.62,1,0,182,-19
+Hall Washing Machine,Washing Machine,Budget,High,Tier 1,2,2.4,3.4,0.15,0.8,136,20,0.74,0.63,1,0,80,100
+Kitchen Microwave,Microwave,Budget,High,Tier 2,3,2.4,1.4,0.14,0.7,361,34,0.56,0.4,0,0,150,189
+Kitchen AC,AC,Mid,Low,Tier 2,5,3.2,3.8,0.55,2.1,407,25,0.39,0.49,0,0,146,11
+Living Room Inverter,Inverter,Budget,Medium,Tier 3,4,3.9,5.4,0.77,0.6,559,30,0.48,0.48,0,0,185,-5
+Main Refrigerator,Refrigerator,Budget,Medium,Tier 1,3,6.9,23.2,0.27,0.6,257,28,0.83,0.7,1,0,240,-60
+Hall Refrigerator,Refrigerator,Budget,Medium,Tier 3,1,5.1,24.0,0.77,5.8,304,26,0.7,0.42,0,0,192,-56
+Office Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,5,3.2,9.5,0.55,4.8,231,32,0.63,0.55,0,0,262,109
+Office RO Pump,RO Pump,Budget,Medium,Tier 3,2,4.6,3.4,0.53,7.2,368,17,0.84,0.33,2,0,91,-29
+Guest Refrigerator,Refrigerator,Mid,Medium,Tier 3,4,10.5,24.0,0.41,2.3,443,30,0.85,0.72,0,0,87,39
+Office Water Purifier,Water Purifier,Premium,Low,Tier 3,4,5.7,3.7,0.74,1.5,405,31,0.62,0.67,1,0,90,-22
+Office Air Purifier,Air Purifier,Mid,High,Tier 1,4,3.5,7.6,0.37,1.1,119,24,0.62,0.73,0,0,59,71
+Hall Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,3.2,10.4,0.43,1.0,118,41,0.55,0.55,0,0,158,188
+Kitchen Washing Machine,Washing Machine,Mid,High,Tier 1,4,4.4,2.3,0.31,1.4,50,28,0.59,0.61,0,0,87,97
+Hall Water Purifier,Water Purifier,Mid,Low,Tier 1,3,6.9,3.3,0.22,0.4,50,31,0.44,0.42,1,0,100,-33
+Kitchen Air Purifier,Air Purifier,Budget,Medium,Tier 2,1,2.2,6.4,0.52,2.5,306,28,0.44,0.24,0,0,58,57
+Main Air Purifier,Air Purifier,Mid,Low,Tier 3,3,6.3,4.1,0.53,4.3,600,32,0.41,0.65,0,0,87,29
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,1,3.4,9.5,0.89,3.6,600,40,0.75,0.46,0,0,347,-60
+Guest Geyser,Geyser,Budget,Medium,Tier 2,3,3.8,1.9,0.38,0.0,212,45,0.43,0.52,0,0,64,120
+Office AC,AC,Budget,High,Tier 2,2,12.0,7.8,0.44,3.5,336,36,0.85,0.35,0,0,72,-1
+Bedroom RO Pump,RO Pump,Budget,Medium,Tier 3,2,5.9,2.8,0.75,4.7,244,39,0.53,0.34,3,0,61,7
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,1,2.6,9.7,0.77,6.0,263,42,0.83,0.58,0,0,179,121
+Utility Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,3,4.9,9.3,0.43,1.8,112,33,0.58,0.81,0,0,219,102
+Living Room AC,AC,Premium,Medium,Tier 2,5,7.1,7.0,0.69,2.2,295,41,0.43,0.63,2,0,71,9
+Main Refrigerator,Refrigerator,Budget,Medium,Tier 3,2,5.9,24.0,0.36,5.8,398,37,0.77,0.53,1,0,226,-60
+Guest Air Purifier,Air Purifier,Mid,Medium,Tier 1,3,0.5,6.5,0.39,2.3,243,33,0.79,0.62,0,1,127,65
+Guest AC,AC,Mid,Low,Tier 2,3,3.7,4.0,0.64,5.4,393,34,0.51,0.54,0,0,162,-49
+Bedroom Inverter,Inverter,Budget,Low,Tier 3,2,5.1,4.0,0.71,5.0,380,21,0.58,0.67,1,0,253,-60
+Living Room Washing Machine,Washing Machine,Budget,Low,Tier 3,2,4.8,2.1,0.35,5.1,424,34,0.51,0.4,0,0,100,40
+Main Air Purifier,Air Purifier,Budget,High,Tier 3,1,2.7,7.6,0.5,4.9,289,23,0.61,0.6,1,0,62,51
+Guest Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,2,6.0,9.6,0.61,5.4,259,22,0.63,0.5,0,0,268,-60
+Kitchen Washing Machine,Washing Machine,Budget,Low,Tier 1,3,7.7,2.4,0.29,1.7,85,33,0.58,0.55,3,0,224,-60
+Kitchen Washing Machine,Washing Machine,Budget,High,Tier 1,2,0.9,2.3,0.05,1.2,278,25,0.4,0.71,0,1,163,71
+Main Geyser,Geyser,Mid,Low,Tier 2,4,0.9,2.1,0.63,5.3,283,32,0.55,0.58,0,1,213,18
+Office Geyser,Geyser,Budget,Medium,Tier 2,2,4.9,0.7,0.56,5.0,114,33,0.7,0.49,0,0,164,-18
+Office Washing Machine,Washing Machine,Budget,High,Tier 2,3,6.3,2.7,0.48,2.5,313,33,0.59,0.67,0,0,193,-60
+Guest Geyser,Geyser,Budget,High,Tier 2,2,2.4,3.2,0.53,2.5,183,27,0.58,0.65,0,0,99,101
+Utility RO Pump,RO Pump,Mid,High,Tier 2,3,0.5,3.3,0.33,1.7,503,37,0.51,0.69,0,1,65,72
+Hall Water Purifier,Water Purifier,Budget,Medium,Tier 2,3,3.8,4.8,0.28,3.3,256,31,0.55,0.2,0,0,81,-2
+Living Room Refrigerator,Refrigerator,Mid,High,Tier 1,4,4.9,24.0,0.3,0.7,281,35,0.79,0.65,1,0,103,78
+Kitchen Washing Machine,Washing Machine,Budget,Low,Tier 1,2,3.1,1.9,0.23,1.4,318,25,0.48,0.58,0,0,180,25
+Living Room Washing Machine,Washing Machine,Budget,High,Tier 1,3,7.2,1.9,0.39,0.1,134,31,0.71,0.55,2,0,49,55
+Hall AC,AC,Premium,High,Tier 1,3,4.7,7.7,0.15,1.8,227,39,0.63,0.82,1,0,64,39
+Guest Refrigerator,Refrigerator,Budget,High,Tier 3,3,2.2,24.0,0.35,5.6,486,38,0.65,0.48,1,0,139,63
+Bedroom Microwave,Microwave,Budget,Medium,Tier 2,3,2.4,1.5,0.69,4.9,333,27,0.53,0.58,0,0,303,67
+Hall Washing Machine,Washing Machine,Budget,Low,Tier 1,2,3.8,2.0,0.39,1.6,252,29,0.58,0.52,0,0,237,-59
+Main Inverter,Inverter,Premium,Medium,Tier 3,4,2.9,6.0,1.0,0.0,260,26,0.62,0.83,0,0,107,110
+Living Room Refrigerator,Refrigerator,Mid,Medium,Tier 2,3,0.8,23.3,0.38,3.8,381,28,0.56,0.64,0,1,317,49
+Bedroom AC,AC,Mid,Medium,Tier 1,5,4.4,6.9,0.26,2.0,176,24,0.66,0.67,1,0,107,18
+Hall Air Purifier,Air Purifier,Premium,High,Tier 1,3,2.5,7.6,0.3,1.1,251,31,0.67,0.81,1,0,72,57
+Kitchen Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,2,2.8,9.3,0.27,0.6,303,36,0.88,0.69,1,0,116,199
+Main Refrigerator,Refrigerator,Premium,Medium,Tier 2,5,1.6,22.9,0.37,2.9,394,27,0.65,0.82,0,1,155,221
+Utility Refrigerator,Refrigerator,Budget,Medium,Tier 1,3,9.7,23.6,0.21,1.8,251,31,0.39,0.54,3,0,255,-60
+Kitchen Refrigerator,Refrigerator,Mid,Low,Tier 1,3,5.6,15.9,0.38,1.9,278,31,0.76,0.72,0,0,253,-50
+Living Room Geyser,Geyser,Budget,Low,Tier 1,3,11.2,0.7,0.16,0.0,282,38,0.6,0.57,1,0,165,-60
+Living Room Water Purifier,Water Purifier,Budget,Low,Tier 2,2,3.0,3.9,0.45,6.8,485,28,0.86,0.73,0,0,103,-13
+Utility Refrigerator,Refrigerator,Premium,High,Tier 1,5,5.8,24.0,0.45,0.6,217,29,0.8,0.88,1,0,79,134
+Main AC,AC,Budget,High,Tier 3,1,4.5,8.0,0.68,6.0,440,27,0.56,0.37,0,0,74,-7
+Kitchen Water Purifier,Water Purifier,Premium,Medium,Tier 1,3,2.3,4.6,0.14,2.1,304,25,0.71,0.95,0,0,111,36
+Living Room Inverter,Inverter,Budget,Medium,Tier 2,2,3.0,6.0,0.42,2.4,266,35,0.55,0.25,0,0,206,-25
+Guest Microwave,Microwave,Mid,Medium,Tier 2,3,5.6,1.8,0.45,4.2,173,31,0.62,0.63,2,0,224,11
+Living Room Water Purifier,Water Purifier,Premium,High,Tier 2,4,1.6,6.3,0.34,0.0,374,32,0.7,0.62,0,0,86,17
+Living Room AC,AC,Budget,High,Tier 1,1,7.2,8.0,0.34,0.0,201,40,0.75,0.78,0,0,47,25
+Main Refrigerator,Refrigerator,Premium,Medium,Tier 3,5,4.2,23.1,0.55,6.9,275,40,0.73,0.68,1,0,134,42
+Guest Refrigerator,Refrigerator,Mid,High,Tier 3,5,6.6,24.0,0.7,6.6,480,22,0.63,0.4,2,0,228,-60
+Main Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 1,4,4.9,9.7,0.37,2.9,349,36,0.92,0.57,0,0,276,-16
+Utility Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,4,0.9,10.6,0.23,1.3,73,33,0.58,0.46,1,1,213,215
+Kitchen RO Pump,RO Pump,Mid,High,Tier 3,5,3.7,3.2,0.52,6.4,543,29,0.43,0.46,0,0,71,22
+Main Inverter,Inverter,Mid,Medium,Tier 2,3,7.3,6.4,0.44,5.1,50,34,0.45,0.51,2,0,115,5
+Kitchen Inverter,Inverter,Mid,Medium,Tier 1,3,4.2,6.4,0.24,2.1,184,22,0.8,0.51,2,0,167,-20
+Kitchen Inverter,Inverter,Budget,Medium,Tier 1,3,3.8,5.7,0.37,1.0,386,41,0.61,0.58,1,0,163,8
+Bedroom AC,AC,Budget,Medium,Tier 2,3,4.2,6.7,0.53,2.9,284,35,0.64,0.55,2,0,103,-14
+Hall AC,AC,Premium,Medium,Tier 2,5,0.7,5.5,0.5,2.2,330,27,0.55,0.58,0,1,65,151
+Guest Washing Machine,Washing Machine,Budget,Medium,Tier 2,3,7.8,2.3,0.34,2.0,404,28,0.57,0.3,1,0,152,-52
+Guest Geyser,Geyser,Mid,Medium,Tier 3,3,0.4,1.3,0.3,6.2,214,22,0.53,0.54,0,1,107,148
+Bedroom AC,AC,Premium,Low,Tier 2,5,8.9,4.4,0.26,2.2,328,30,0.68,0.76,1,0,89,-14
+Living Room Ceiling Fan,Ceiling Fan,Budget,High,Tier 1,3,2.9,12.7,0.38,1.7,226,29,0.61,0.64,0,0,245,98
+Hall Geyser,Geyser,Budget,Medium,Tier 2,3,5.1,1.5,0.18,2.4,525,24,0.67,0.57,1,0,215,-60
+Guest Geyser,Geyser,Mid,High,Tier 1,5,0.7,1.3,0.36,1.0,109,37,0.66,0.79,0,1,154,95
+Living Room Refrigerator,Refrigerator,Budget,Low,Tier 1,2,6.2,16.9,0.46,0.3,186,40,0.57,0.67,1,0,289,-60
+Guest Refrigerator,Refrigerator,Mid,Medium,Tier 1,5,5.6,24.0,0.05,1.6,136,32,0.44,0.92,0,0,176,109
+Utility Refrigerator,Refrigerator,Mid,Medium,Tier 1,2,5.3,23.7,0.24,0.0,127,30,0.43,0.95,0,0,188,50
+Hall Ceiling Fan,Ceiling Fan,Mid,High,Tier 2,5,0.6,13.0,0.43,4.3,444,35,0.95,0.34,0,1,197,217
+Kitchen Geyser,Geyser,Budget,Low,Tier 1,1,2.1,1.1,0.15,2.9,222,32,0.8,0.29,0,0,139,21
+Kitchen Air Purifier,Air Purifier,Mid,High,Tier 2,3,4.9,7.4,0.32,2.6,259,26,0.78,0.55,2,0,95,-23
+Hall Refrigerator,Refrigerator,Mid,Medium,Tier 2,3,7.7,23.9,0.27,2.6,263,28,0.54,0.61,3,0,70,65
+Office Washing Machine,Washing Machine,Budget,Medium,Tier 2,2,1.8,1.2,0.43,0.3,258,30,0.62,0.49,0,0,128,89
+Guest Washing Machine,Washing Machine,Mid,Medium,Tier 3,3,1.9,3.2,1.0,3.5,363,33,0.52,0.58,0,0,176,41
+Utility Ceiling Fan,Ceiling Fan,Premium,Low,Tier 3,5,4.7,7.6,0.51,6.4,268,32,0.46,0.62,2,0,215,113
+Office Ceiling Fan,Ceiling Fan,Mid,Medium,Tier 2,4,12.0,10.2,0.72,4.2,292,33,0.55,0.47,1,0,216,-43
+Main Refrigerator,Refrigerator,Mid,Medium,Tier 1,5,2.3,24.0,0.16,1.2,188,23,0.78,0.53,0,0,228,99
+Office RO Pump,RO Pump,Budget,Medium,Tier 2,2,2.9,1.3,0.17,3.9,237,36,0.72,0.48,1,0,142,-17
+Main AC,AC,Budget,Medium,Tier 2,1,2.6,4.5,0.2,1.3,337,32,0.5,0.6,0,0,61,63
+Living Room Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,3,3.5,9.8,0.3,1.4,242,45,0.58,0.49,1,0,134,174
+Utility AC,AC,Budget,Low,Tier 1,3,8.1,3.4,0.27,2.2,170,30,0.71,0.52,1,0,90,-21
+Main Refrigerator,Refrigerator,Premium,Low,Tier 1,4,3.6,16.7,0.39,1.5,207,34,0.55,0.82,0,0,125,169
+Bedroom Ceiling Fan,Ceiling Fan,Budget,Low,Tier 2,3,12.0,7.1,0.27,5.0,557,45,0.63,0.48,2,0,158,4
+Main Refrigerator,Refrigerator,Mid,Low,Tier 2,4,4.1,17.4,0.33,5.1,553,33,0.67,0.68,0,0,167,81
+Office Washing Machine,Washing Machine,Budget,Medium,Tier 1,2,8.6,1.1,0.54,1.4,125,32,0.67,0.44,2,0,195,-60
+Hall Water Purifier,Water Purifier,Budget,Low,Tier 3,4,3.0,3.7,0.79,0.0,310,26,0.65,0.31,0,0,87,31
+Hall Refrigerator,Refrigerator,Budget,High,Tier 3,3,1.3,24.0,0.56,6.7,293,41,0.54,0.49,0,0,145,60
+Office Air Purifier,Air Purifier,Budget,Low,Tier 1,3,3.6,4.4,0.41,0.0,315,25,0.55,0.6,1,0,79,81
+Guest Ceiling Fan,Ceiling Fan,Mid,Low,Tier 3,3,5.4,6.7,0.55,0.0,372,35,0.48,0.4,1,0,350,-60
+Living Room Ceiling Fan,Ceiling Fan,Premium,High,Tier 1,3,2.1,13.8,0.35,0.0,242,29,0.43,0.91,0,0,278,153
+Utility Washing Machine,Washing Machine,Premium,Medium,Tier 3,4,7.7,1.7,0.8,6.9,600,31,0.61,0.88,0,0,102,-9
+Main Geyser,Geyser,Budget,Medium,Tier 3,3,2.6,2.6,0.51,5.5,419,23,0.72,0.37,0,0,197,-39
+Guest Refrigerator,Refrigerator,Mid,High,Tier 1,4,1.6,24.0,0.27,1.2,284,40,0.45,0.78,0,1,160,160
+Guest Refrigerator,Refrigerator,Budget,High,Tier 3,2,12.0,24.0,0.39,5.7,482,30,0.65,0.2,3,0,145,-1
+Kitchen Refrigerator,Refrigerator,Premium,High,Tier 3,5,2.0,24.0,0.3,0.8,349,25,0.71,0.78,0,0,162,162
+Guest RO Pump,RO Pump,Mid,Low,Tier 3,3,2.6,1.6,0.58,4.1,547,40,0.4,0.4,0,0,135,-22
+Office Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 3,2,6.0,10.4,0.65,3.2,318,29,0.59,0.57,0,0,369,-60
+Guest Ceiling Fan,Ceiling Fan,Budget,High,Tier 2,3,2.9,12.8,0.73,2.7,467,34,0.82,0.38,0,0,204,93
+Living Room Water Purifier,Water Purifier,Budget,High,Tier 1,2,1.7,4.9,0.33,1.2,167,37,0.69,0.54,1,1,67,52
+Bedroom Water Purifier,Water Purifier,Budget,Low,Tier 3,2,2.4,1.7,0.78,5.7,363,35,0.4,0.35,2,0,83,0
+Utility Geyser,Geyser,Premium,Medium,Tier 2,4,11.7,2.3,0.52,3.6,200,19,0.7,0.67,1,0,162,-52
+Guest Geyser,Geyser,Mid,Medium,Tier 2,3,5.5,2.2,0.18,0.0,218,36,0.53,0.77,0,0,90,92
+Bedroom Water Purifier,Water Purifier,Premium,Low,Tier 2,5,6.3,4.6,0.44,2.2,273,31,0.7,0.69,1,0,99,-30
+Bedroom AC,AC,Budget,Medium,Tier 2,4,4.5,6.0,0.54,2.5,53,30,0.54,0.75,2,0,195,-60
+Main AC,AC,Mid,Medium,Tier 1,4,5.1,5.2,0.37,0.0,199,31,0.61,0.55,0,0,22,98
+Living Room Inverter,Inverter,Budget,Medium,Tier 2,2,2.8,5.7,0.45,0.5,264,22,0.56,0.68,0,0,165,49
+Office Water Purifier,Water Purifier,Mid,Low,Tier 1,3,4.1,3.5,0.35,0.0,291,33,0.62,0.4,0,0,104,10
+Kitchen Inverter,Inverter,Budget,Medium,Tier 2,2,0.6,5.4,0.5,0.3,367,24,0.55,0.47,0,1,143,126
+Bedroom Refrigerator,Refrigerator,Budget,Low,Tier 3,2,7.0,17.8,0.53,6.3,335,30,0.59,0.39,1,0,225,-60
+Kitchen Geyser,Geyser,Mid,Medium,Tier 2,2,2.8,2.8,0.48,0.0,270,33,0.48,0.73,1,0,132,82
+Kitchen Refrigerator,Refrigerator,Budget,Low,Tier 2,3,1.4,17.1,0.35,0.2,294,38,0.68,0.52,0,0,221,77
+Living Room Refrigerator,Refrigerator,Mid,High,Tier 1,3,4.3,24.0,0.1,1.1,354,27,0.64,0.35,2,0,154,20
+Guest AC,AC,Mid,Low,Tier 3,4,3.3,3.4,0.7,5.4,321,41,0.43,0.34,1,0,108,-18
+Kitchen AC,AC,Budget,Medium,Tier 2,1,6.9,6.9,0.54,2.5,241,38,0.74,0.38,1,0,167,-60
+Living Room RO Pump,RO Pump,Premium,Low,Tier 1,5,3.6,1.8,0.27,0.1,118,29,0.6,0.86,0,0,111,49
+Living Room Washing Machine,Washing Machine,Mid,Low,Tier 1,3,2.4,1.1,0.25,0.0,87,25,0.64,0.7,0,0,207,42
+Utility Geyser,Geyser,Mid,Low,Tier 1,3,3.7,1.3,0.2,1.1,248,23,0.71,0.56,0,0,127,53
+Living Room Water Purifier,Water Purifier,Mid,Low,Tier 2,4,9.2,3.1,0.43,7.1,342,34,0.66,0.48,3,0,124,-60
+Utility Washing Machine,Washing Machine,Mid,Low,Tier 3,4,7.0,1.3,0.36,4.2,574,28,0.76,0.59,3,0,216,-60
+Bedroom Geyser,Geyser,Mid,Medium,Tier 2,5,5.5,0.6,0.24,1.9,435,39,0.58,0.41,0,0,145,-26
+Living Room Refrigerator,Refrigerator,Premium,Medium,Tier 1,4,7.2,24.0,0.26,1.7,436,28,0.74,0.8,0,0,130,54
+Main Inverter,Inverter,Mid,Low,Tier 3,4,5.8,4.1,0.52,4.1,411,27,0.63,0.54,0,0,147,-2
+Hall Ceiling Fan,Ceiling Fan,Budget,Medium,Tier 1,4,1.9,10.7,0.25,0.0,197,33,0.68,0.52,0,0,357,72
+Living Room Air Purifier,Air Purifier,Budget,Medium,Tier 3,2,6.3,5.9,0.48,3.7,264,28,0.67,0.5,1,0,68,4
+Kitchen Water Purifier,Water Purifier,Mid,Low,Tier 1,4,7.8,3.4,0.31,1.4,283,32,0.77,0.61,1,0,115,-43
+Hall AC,AC,Budget,Medium,Tier 2,2,8.1,5.3,0.41,2.1,333,38,0.71,0.56,2,0,72,6
+Living Room RO Pump,RO Pump,Budget,Low,Tier 3,3,1.6,2.2,0.29,5.6,498,33,0.57,0.29,0,1,158,-14
+Bedroom Washing Machine,Washing Machine,Budget,Low,Tier 1,3,2.6,0.7,0.22,1.6,117,33,0.54,0.62,0,0,138,113
+Kitchen AC,AC,Mid,Medium,Tier 2,4,2.3,5.7,0.65,2.2,359,33,0.61,0.67,1,0,72,68
+Hall Washing Machine,Washing Machine,Budget,High,Tier 3,3,3.0,2.3,0.42,4.5,445,22,0.53,0.49,0,0,82,94
+Hall Ceiling Fan,Ceiling Fan,Mid,High,Tier 1,4,5.1,13.1,0.34,0.7,233,34,0.49,0.67,1,0,145,164
+Guest Microwave,Microwave,Mid,High,Tier 1,4,4.2,0.2,0.23,1.5,159,33,0.36,0.59,1,0,197,104
+Guest Air Purifier,Air Purifier,Mid,Medium,Tier 2,3,4.2,5.9,0.52,2.0,451,37,0.43,0.66,2,0,92,30
+Living Room Ceiling Fan,Ceiling Fan,Budget,Low,Tier 1,3,1.2,7.5,0.1,1.4,405,36,0.86,0.56,0,0,192,224
+Bedroom Refrigerator,Refrigerator,Mid,Medium,Tier 1,5,2.5,23.8,0.21,1.2,120,31,0.54,0.46,0,0,190,130
+Utility RO Pump,RO Pump,Mid,Low,Tier 2,4,8.4,1.6,0.47,0.0,399,38,0.85,0.65,2,0,77,-9
+Guest Water Purifier,Water Purifier,Mid,Low,Tier 3,3,7.8,3.6,0.61,5.5,75,30,0.67,0.3,1,0,115,-60
+Bedroom Microwave,Microwave,Mid,Low,Tier 1,4,3.6,0.3,0.38,1.1,280,33,0.61,0.63,2,0,367,-13
+Guest AC,AC,Budget,Medium,Tier 1,3,6.3,5.4,0.06,2.0,52,30,0.44,0.5,1,0,102,0
+Guest Inverter,Inverter,Premium,Medium,Tier 3,5,4.8,6.0,0.67,2.1,357,35,0.62,0.6,0,0,167,-5
+Guest Refrigerator,Refrigerator,Budget,Low,Tier 2,1,6.8,17.4,0.33,2.8,176,30,0.85,0.52,0,0,371,-60

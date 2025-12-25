@@ -1,0 +1,30 @@
+{
+  "created_at": "2025-12-25T09:30:21.635305Z",
+  "model": "RandomForestRegressor",
+  "rows_train": 800,
+  "rows_test": 200,
+  "mae_days": 28.2,
+  "r2": 0.747,
+  "categorical_features": [
+    "appliance_type",
+    "brand_tier",
+    "usage_level",
+    "city_tier"
+  ],
+  "numerical_features": [
+    "star_rating",
+    "age_years",
+    "usage_hours_per_day",
+    "voltage_fluctuation_index",
+    "power_outage_days_per_month",
+    "water_hardness_ppm",
+    "ambient_temp_c",
+    "humidity_level",
+    "maintenance_quality",
+    "past_breakdowns",
+    "under_warranty",
+    "last_service_days_ago"
+  ],
+  "target": "days_to_next_service",
+  "notes": "Synthetic India-context dataset. Star rating included (1-5). No dust parameter."
+}
